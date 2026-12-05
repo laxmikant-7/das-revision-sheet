@@ -9,6 +9,7 @@ A dark-mode DSA revision dashboard built around the public video catalogue of [C
 - 827 verified direct LeetCode links from explicit problem numbers or exact titles
 - Priority-based DSA learning path, global search, filters, bookmarks, and revision queue
 - Persistent statuses: Not Started, Attempted, Solved, and Needs Revision
+- A four-step per-problem checklist that shows exactly where you left off
 - Notes, approaches, complexity, solution-watched state, and bookmarks stored locally
 - Responsive React application with no backend requirement
 
