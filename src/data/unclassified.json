@@ -1,0 +1,2529 @@
+[
+  {
+    "id": "f0HBW-47wwU",
+    "title": "Your Roadmap to Master Advanced AI | What's Coming in This Playlist? | Advanced AI Playlist | MIK",
+    "url": "https://www.youtube.com/watch?v=f0HBW-47wwU",
+    "thumbnail": "https://i.ytimg.com/vi/f0HBW-47wwU/hqdefault.jpg",
+    "topics": [
+      "Unclassified"
+    ],
+    "patterns": [],
+    "leetcodeUrl": "",
+    "playlistMemberships": [
+      {
+        "playlistId": "PLGSKQmIKK2zQ",
+        "playlistName": "Build Real AI Projects: From First Python Script to Autonomous Agents | codestorywithMIK",
+        "position": 0
+      }
+    ]
+  },
+  {
+    "id": "8xQOyAxSqg8",
+    "title": "Complete Setup for AI Development | VS Code, Python, Ollama | Local LLM | Advanced AI Playlist | MIK",
+    "url": "https://www.youtube.com/watch?v=8xQOyAxSqg8",
+    "thumbnail": "https://i.ytimg.com/vi/8xQOyAxSqg8/hqdefault.jpg",
+    "topics": [
+      "Unclassified"
+    ],
+    "patterns": [],
+    "leetcodeUrl": "",
+    "playlistMemberships": [
+      {
+        "playlistId": "PLGSKQmIKK2zQ",
+        "playlistName": "Build Real AI Projects: From First Python Script to Autonomous Agents | codestorywithMIK",
+        "position": 1
+      }
+    ]
+  },
+  {
+    "id": "gj3u7OxE0o0",
+    "title": "Build Your First AI Assistant in Python | OpenAI API Style | Deep Dive | Advanced AI Playlist | MIK",
+    "url": "https://www.youtube.com/watch?v=gj3u7OxE0o0",
+    "thumbnail": "https://i.ytimg.com/vi/gj3u7OxE0o0/hqdefault.jpg",
+    "topics": [
+      "Unclassified"
+    ],
+    "patterns": [],
+    "leetcodeUrl": "",
+    "playlistMemberships": [
+      {
+        "playlistId": "PLGSKQmIKK2zQ",
+        "playlistName": "Build Real AI Projects: From First Python Script to Autonomous Agents | codestorywithMIK",
+        "position": 2
+      }
+    ]
+  },
+  {
+    "id": "8EnFDW3LmvY",
+    "title": "Make Your AI Assistant Chat Continuously | Conversation Loop | Advanced AI Playlist | MIK",
+    "url": "https://www.youtube.com/watch?v=8EnFDW3LmvY",
+    "thumbnail": "https://i.ytimg.com/vi/8EnFDW3LmvY/hqdefault.jpg",
+    "topics": [
+      "Unclassified"
+    ],
+    "patterns": [],
+    "leetcodeUrl": "",
+    "playlistMemberships": [
+      {
+        "playlistId": "PLGSKQmIKK2zQ",
+        "playlistName": "Build Real AI Projects: From First Python Script to Autonomous Agents | codestorywithMIK",
+        "position": 3
+      }
+    ]
+  },
+  {
+    "id": "uMyhG6usK2o",
+    "title": "Give Your AI Assistant Memory | Conversation History | Context Window | Advanced AI Playlist | MIK",
+    "url": "https://www.youtube.com/watch?v=uMyhG6usK2o",
+    "thumbnail": "https://i.ytimg.com/vi/uMyhG6usK2o/hqdefault.jpg",
+    "topics": [
+      "Unclassified"
+    ],
+    "patterns": [],
+    "leetcodeUrl": "",
+    "playlistMemberships": [
+      {
+        "playlistId": "PLGSKQmIKK2zQ",
+        "playlistName": "Build Real AI Projects: From First Python Script to Autonomous Agents | codestorywithMIK",
+        "position": 4
+      }
+    ]
+  },
+  {
+    "id": "JAn2cd6e-Jo",
+    "title": "Give Your AI Assistant a Personality | System Prompt | Prompt Engineering | Advanced AI Playlist",
+    "url": "https://www.youtube.com/watch?v=JAn2cd6e-Jo",
+    "thumbnail": "https://i.ytimg.com/vi/JAn2cd6e-Jo/hqdefault.jpg",
+    "topics": [
+      "Unclassified"
+    ],
+    "patterns": [],
+    "leetcodeUrl": "",
+    "playlistMemberships": [
+      {
+        "playlistId": "PLGSKQmIKK2zQ",
+        "playlistName": "Build Real AI Projects: From First Python Script to Autonomous Agents | codestorywithMIK",
+        "position": 5
+      }
+    ]
+  },
+  {
+    "id": "yqy-nwsFG9M",
+    "title": "Make Your AI Assistant Use Tools | Tool Calling | Function Calling Explained | Advanced AI Playlist",
+    "url": "https://www.youtube.com/watch?v=yqy-nwsFG9M",
+    "thumbnail": "https://i.ytimg.com/vi/yqy-nwsFG9M/hqdefault.jpg",
+    "topics": [
+      "Unclassified"
+    ],
+    "patterns": [],
+    "leetcodeUrl": "",
+    "playlistMemberships": [
+      {
+        "playlistId": "PLGSKQmIKK2zQ",
+        "playlistName": "Build Real AI Projects: From First Python Script to Autonomous Agents | codestorywithMIK",
+        "position": 6
+      }
+    ]
+  },
+  {
+    "id": "XIu9qPeL6Ak",
+    "title": "Tool Calling With Parameters | Add a Weather API Tool to Your AI Assistant | Advanced AI Playlist",
+    "url": "https://www.youtube.com/watch?v=XIu9qPeL6Ak",
+    "thumbnail": "https://i.ytimg.com/vi/XIu9qPeL6Ak/hqdefault.jpg",
+    "topics": [
+      "Unclassified"
+    ],
+    "patterns": [],
+    "leetcodeUrl": "",
+    "playlistMemberships": [
+      {
+        "playlistId": "PLGSKQmIKK2zQ",
+        "playlistName": "Build Real AI Projects: From First Python Script to Autonomous Agents | codestorywithMIK",
+        "position": 7
+      }
+    ]
+  },
+  {
+    "id": "22C9W0-9TC8",
+    "title": "How AI Agents Use Multiple Tools | Chained Tool Calling Explained | Advanced AI Playlist | MIK",
+    "url": "https://www.youtube.com/watch?v=22C9W0-9TC8",
+    "thumbnail": "https://i.ytimg.com/vi/22C9W0-9TC8/hqdefault.jpg",
+    "topics": [
+      "Unclassified"
+    ],
+    "patterns": [],
+    "leetcodeUrl": "",
+    "playlistMemberships": [
+      {
+        "playlistId": "PLGSKQmIKK2zQ",
+        "playlistName": "Build Real AI Projects: From First Python Script to Autonomous Agents | codestorywithMIK",
+        "position": 8
+      }
+    ]
+  },
+  {
+    "id": "8JuYTUpG-5g",
+    "title": "Make your AI Agent Look Cool | Refactoring | Debug Logging | Bug Fixes | Advanced AI Playlist | MIK",
+    "url": "https://www.youtube.com/watch?v=8JuYTUpG-5g",
+    "thumbnail": "https://i.ytimg.com/vi/8JuYTUpG-5g/hqdefault.jpg",
+    "topics": [
+      "Unclassified"
+    ],
+    "patterns": [],
+    "leetcodeUrl": "",
+    "playlistMemberships": [
+      {
+        "playlistId": "PLGSKQmIKK2zQ",
+        "playlistName": "Build Real AI Projects: From First Python Script to Autonomous Agents | codestorywithMIK",
+        "position": 9
+      }
+    ]
+  },
+  {
+    "id": "otDELFAfSCM",
+    "title": "Make Your AI Respond Word by Word Like ChatGPT | LLM Streaming in Python | Advanced AI Playlist",
+    "url": "https://www.youtube.com/watch?v=otDELFAfSCM",
+    "thumbnail": "https://i.ytimg.com/vi/otDELFAfSCM/hqdefault.jpg",
+    "topics": [
+      "Unclassified"
+    ],
+    "patterns": [],
+    "leetcodeUrl": "",
+    "playlistMemberships": [
+      {
+        "playlistId": "PLGSKQmIKK2zQ",
+        "playlistName": "Build Real AI Projects: From First Python Script to Autonomous Agents | codestorywithMIK",
+        "position": 10
+      }
+    ]
+  },
+  {
+    "id": "V17i8aU7vL4",
+    "title": "Add Streaming to Your AI Agent |  Ctrl+C Handling Like Claude | Advanced AI Playlist | MIK",
+    "url": "https://www.youtube.com/watch?v=V17i8aU7vL4",
+    "thumbnail": "https://i.ytimg.com/vi/V17i8aU7vL4/hqdefault.jpg",
+    "topics": [
+      "Unclassified"
+    ],
+    "patterns": [],
+    "leetcodeUrl": "",
+    "playlistMemberships": [
+      {
+        "playlistId": "PLGSKQmIKK2zQ",
+        "playlistName": "Build Real AI Projects: From First Python Script to Autonomous Agents | codestorywithMIK",
+        "position": 11
+      }
+    ]
+  },
+  {
+    "id": "tBDI4RTmruY",
+    "title": "Give Your AI Agent Knowledge Base | RAG Part 1: Embedding | Cosine Similarity | Advanced AI Playlist",
+    "url": "https://www.youtube.com/watch?v=tBDI4RTmruY",
+    "thumbnail": "https://i.ytimg.com/vi/tBDI4RTmruY/hqdefault.jpg",
+    "topics": [
+      "Unclassified"
+    ],
+    "patterns": [],
+    "leetcodeUrl": "",
+    "playlistMemberships": [
+      {
+        "playlistId": "PLGSKQmIKK2zQ",
+        "playlistName": "Build Real AI Projects: From First Python Script to Autonomous Agents | codestorywithMIK",
+        "position": 12
+      }
+    ]
+  },
+  {
+    "id": "s1KC4CKx8Ww",
+    "title": "Make Your AI Agent Search Documents | RAG Part 2: Embedding & Searching | Advanced AI Playlist | MIK",
+    "url": "https://www.youtube.com/watch?v=s1KC4CKx8Ww",
+    "thumbnail": "https://i.ytimg.com/vi/s1KC4CKx8Ww/hqdefault.jpg",
+    "topics": [
+      "Unclassified"
+    ],
+    "patterns": [],
+    "leetcodeUrl": "",
+    "playlistMemberships": [
+      {
+        "playlistId": "PLGSKQmIKK2zQ",
+        "playlistName": "Build Real AI Projects: From First Python Script to Autonomous Agents | codestorywithMIK",
+        "position": 13
+      }
+    ]
+  },
+  {
+    "id": "FNZvyn1Sh_4",
+    "title": "Chunking Documents for RAG | RAG Part 3: Create Chunks | Save Vector Store | Advanced AI Playlist",
+    "url": "https://www.youtube.com/watch?v=FNZvyn1Sh_4",
+    "thumbnail": "https://i.ytimg.com/vi/FNZvyn1Sh_4/hqdefault.jpg",
+    "topics": [
+      "Unclassified"
+    ],
+    "patterns": [],
+    "leetcodeUrl": "",
+    "playlistMemberships": [
+      {
+        "playlistId": "PLGSKQmIKK2zQ",
+        "playlistName": "Build Real AI Projects: From First Python Script to Autonomous Agents | codestorywithMIK",
+        "position": 14
+      }
+    ]
+  },
+  {
+    "id": "6uMX4xr-D2Y",
+    "title": "Add RAG to Your AI Agent | RAG Part 4: Knowledge Base Tool & Live Demo | Advanced AI Playlist",
+    "url": "https://www.youtube.com/watch?v=6uMX4xr-D2Y",
+    "thumbnail": "https://i.ytimg.com/vi/6uMX4xr-D2Y/hqdefault.jpg",
+    "topics": [
+      "Unclassified"
+    ],
+    "patterns": [],
+    "leetcodeUrl": "",
+    "playlistMemberships": [
+      {
+        "playlistId": "PLGSKQmIKK2zQ",
+        "playlistName": "Build Real AI Projects: From First Python Script to Autonomous Agents | codestorywithMIK",
+        "position": 15
+      }
+    ]
+  },
+  {
+    "id": "_Bn4myaBo6A",
+    "title": "Using Vector DB in AI Agent  | RAG Part 5: ChromaDB | Advanced AI Playlist | @codestorywithMIK",
+    "url": "https://www.youtube.com/watch?v=_Bn4myaBo6A",
+    "thumbnail": "https://i.ytimg.com/vi/_Bn4myaBo6A/hqdefault.jpg",
+    "topics": [
+      "Unclassified"
+    ],
+    "patterns": [],
+    "leetcodeUrl": "",
+    "playlistMemberships": [
+      {
+        "playlistId": "PLGSKQmIKK2zQ",
+        "playlistName": "Build Real AI Projects: From First Python Script to Autonomous Agents | codestorywithMIK",
+        "position": 16
+      }
+    ]
+  },
+  {
+    "id": "Agb-ZOLDdUo",
+    "title": "Persistent Chat Memory for Your AI Agent | Save and Resume AI Agent Chats | Advanced AI Playlist",
+    "url": "https://www.youtube.com/watch?v=Agb-ZOLDdUo",
+    "thumbnail": "https://i.ytimg.com/vi/Agb-ZOLDdUo/hqdefault.jpg",
+    "topics": [
+      "Unclassified"
+    ],
+    "patterns": [],
+    "leetcodeUrl": "",
+    "playlistMemberships": [
+      {
+        "playlistId": "PLGSKQmIKK2zQ",
+        "playlistName": "Build Real AI Projects: From First Python Script to Autonomous Agents | codestorywithMIK",
+        "position": 17
+      }
+    ]
+  },
+  {
+    "id": "SbWIboNkjbY",
+    "title": "What is MCP ? | Why AI Agents Need It | How It Works | Simplified | Advanced AI Playlist | MIK",
+    "url": "https://www.youtube.com/watch?v=SbWIboNkjbY",
+    "thumbnail": "https://i.ytimg.com/vi/SbWIboNkjbY/hqdefault.jpg",
+    "topics": [
+      "Unclassified"
+    ],
+    "patterns": [],
+    "leetcodeUrl": "",
+    "playlistMemberships": [
+      {
+        "playlistId": "PLGSKQmIKK2zQ",
+        "playlistName": "Build Real AI Projects: From First Python Script to Autonomous Agents | codestorywithMIK",
+        "position": 18
+      }
+    ]
+  },
+  {
+    "id": "fMHGSx8B9gs",
+    "title": "ChatGPT isn't Magic: The Simplest LLM Explanation Ever | AI Fundamentals Decoded | codestorywithMIK",
+    "url": "https://www.youtube.com/watch?v=fMHGSx8B9gs",
+    "thumbnail": "https://i.ytimg.com/vi/fMHGSx8B9gs/hqdefault.jpg",
+    "topics": [
+      "Unclassified"
+    ],
+    "patterns": [],
+    "leetcodeUrl": "",
+    "playlistMemberships": [
+      {
+        "playlistId": "PLUqOqHuQynYk",
+        "playlistName": "AI Fundamentals Decoded in 5 Minutes | codestorywithMIK",
+        "position": 0
+      }
+    ]
+  },
+  {
+    "id": "NnUZLEVSaLk",
+    "title": "AI Can't Read Words | What Tokens Actually Are | AI Fundamentals Decoded | codestorywithMIK",
+    "url": "https://www.youtube.com/watch?v=NnUZLEVSaLk",
+    "thumbnail": "https://i.ytimg.com/vi/NnUZLEVSaLk/hqdefault.jpg",
+    "topics": [
+      "Unclassified"
+    ],
+    "patterns": [],
+    "leetcodeUrl": "",
+    "playlistMemberships": [
+      {
+        "playlistId": "PLUqOqHuQynYk",
+        "playlistName": "AI Fundamentals Decoded in 5 Minutes | codestorywithMIK",
+        "position": 1
+      }
+    ]
+  },
+  {
+    "id": "pnCGqI7Cfcs",
+    "title": "How AI Actually Understands Meaning | What Are Embeddings? | AI Fundamentals Decoded | MIK",
+    "url": "https://www.youtube.com/watch?v=pnCGqI7Cfcs",
+    "thumbnail": "https://i.ytimg.com/vi/pnCGqI7Cfcs/hqdefault.jpg",
+    "topics": [
+      "Unclassified"
+    ],
+    "patterns": [],
+    "leetcodeUrl": "",
+    "playlistMemberships": [
+      {
+        "playlistId": "PLUqOqHuQynYk",
+        "playlistName": "AI Fundamentals Decoded in 5 Minutes | codestorywithMIK",
+        "position": 2
+      }
+    ]
+  },
+  {
+    "id": "RRCBHAIPXSk",
+    "title": "Where Does AI Store Its Memories? | What is a Vector Database? | AI Fundamentals Decoded | MIK",
+    "url": "https://www.youtube.com/watch?v=RRCBHAIPXSk",
+    "thumbnail": "https://i.ytimg.com/vi/RRCBHAIPXSk/hqdefault.jpg",
+    "topics": [
+      "Unclassified"
+    ],
+    "patterns": [],
+    "leetcodeUrl": "",
+    "playlistMemberships": [
+      {
+        "playlistId": "PLUqOqHuQynYk",
+        "playlistName": "AI Fundamentals Decoded in 5 Minutes | codestorywithMIK",
+        "position": 3
+      }
+    ]
+  },
+  {
+    "id": "3ViPZOMSBsI",
+    "title": "How to Give ChatGPT Your Private Data | What is RAG? | AI Fundamentals Decoded | codestorywithMIK",
+    "url": "https://www.youtube.com/watch?v=3ViPZOMSBsI",
+    "thumbnail": "https://i.ytimg.com/vi/3ViPZOMSBsI/hqdefault.jpg",
+    "topics": [
+      "Unclassified"
+    ],
+    "patterns": [],
+    "leetcodeUrl": "",
+    "playlistMemberships": [
+      {
+        "playlistId": "PLUqOqHuQynYk",
+        "playlistName": "AI Fundamentals Decoded in 5 Minutes | codestorywithMIK",
+        "position": 4
+      }
+    ]
+  },
+  {
+    "id": "nZ7BX18UqQQ",
+    "title": "What\u2019s Actually Inside an LLM? | The Transformer Explained | AI Fundamentals Decoded | MIK",
+    "url": "https://www.youtube.com/watch?v=nZ7BX18UqQQ",
+    "thumbnail": "https://i.ytimg.com/vi/nZ7BX18UqQQ/hqdefault.jpg",
+    "topics": [
+      "Unclassified"
+    ],
+    "patterns": [],
+    "leetcodeUrl": "",
+    "playlistMemberships": [
+      {
+        "playlistId": "PLUqOqHuQynYk",
+        "playlistName": "AI Fundamentals Decoded in 5 Minutes | codestorywithMIK",
+        "position": 5
+      }
+    ]
+  },
+  {
+    "id": "RObFfdAPFR8",
+    "title": "How Transformers Actually Think: Query, Key & Value (Q, K, V) | AI Fundamentals Decoded | MIK",
+    "url": "https://www.youtube.com/watch?v=RObFfdAPFR8",
+    "thumbnail": "https://i.ytimg.com/vi/RObFfdAPFR8/hqdefault.jpg",
+    "topics": [
+      "Unclassified"
+    ],
+    "patterns": [],
+    "leetcodeUrl": "",
+    "playlistMemberships": [
+      {
+        "playlistId": "PLUqOqHuQynYk",
+        "playlistName": "AI Fundamentals Decoded in 5 Minutes | codestorywithMIK",
+        "position": 6
+      }
+    ]
+  },
+  {
+    "id": "r_zb6O05_2Q",
+    "title": "Why Self-Attention is Slow | AI Fundamentals Decoded | codestorywithMIK",
+    "url": "https://www.youtube.com/watch?v=r_zb6O05_2Q",
+    "thumbnail": "https://i.ytimg.com/vi/r_zb6O05_2Q/hqdefault.jpg",
+    "topics": [
+      "Unclassified"
+    ],
+    "patterns": [],
+    "leetcodeUrl": "",
+    "playlistMemberships": [
+      {
+        "playlistId": "PLUqOqHuQynYk",
+        "playlistName": "AI Fundamentals Decoded in 5 Minutes | codestorywithMIK",
+        "position": 7
+      }
+    ]
+  },
+  {
+    "id": "puBoCy_RfbY",
+    "title": "Why Can't AI Remember Everything? The Truth About Context Windows | AI Fundamentals Decoded | MIK",
+    "url": "https://www.youtube.com/watch?v=puBoCy_RfbY",
+    "thumbnail": "https://i.ytimg.com/vi/puBoCy_RfbY/hqdefault.jpg",
+    "topics": [
+      "Unclassified"
+    ],
+    "patterns": [],
+    "leetcodeUrl": "",
+    "playlistMemberships": [
+      {
+        "playlistId": "PLUqOqHuQynYk",
+        "playlistName": "AI Fundamentals Decoded in 5 Minutes | codestorywithMIK",
+        "position": 8
+      }
+    ]
+  },
+  {
+    "id": "dMoeiDMSWN8",
+    "title": "What are Parameters | The Real Meaning Behind Model Sizes | AI Fundamentals Decoded | MIK",
+    "url": "https://www.youtube.com/watch?v=dMoeiDMSWN8",
+    "thumbnail": "https://i.ytimg.com/vi/dMoeiDMSWN8/hqdefault.jpg",
+    "topics": [
+      "Unclassified"
+    ],
+    "patterns": [],
+    "leetcodeUrl": "",
+    "playlistMemberships": [
+      {
+        "playlistId": "PLUqOqHuQynYk",
+        "playlistName": "AI Fundamentals Decoded in 5 Minutes | codestorywithMIK",
+        "position": 9
+      }
+    ]
+  },
+  {
+    "id": "ekTZNRYB5ZQ",
+    "title": "How AI Specializes: Pre-training vs Fine-tuning | AI Fundamentals Decoded | codestorywithMIK",
+    "url": "https://www.youtube.com/watch?v=ekTZNRYB5ZQ",
+    "thumbnail": "https://i.ytimg.com/vi/ekTZNRYB5ZQ/hqdefault.jpg",
+    "topics": [
+      "Unclassified"
+    ],
+    "patterns": [],
+    "leetcodeUrl": "",
+    "playlistMemberships": [
+      {
+        "playlistId": "PLUqOqHuQynYk",
+        "playlistName": "AI Fundamentals Decoded in 5 Minutes | codestorywithMIK",
+        "position": 10
+      }
+    ]
+  },
+  {
+    "id": "ASDw6qiG6IQ",
+    "title": "Why AI Sometimes Makes Things Up | Inference, Temperature & Hallucinations | AI Fundamentals Decoded",
+    "url": "https://www.youtube.com/watch?v=ASDw6qiG6IQ",
+    "thumbnail": "https://i.ytimg.com/vi/ASDw6qiG6IQ/hqdefault.jpg",
+    "topics": [
+      "Unclassified"
+    ],
+    "patterns": [],
+    "leetcodeUrl": "",
+    "playlistMemberships": [
+      {
+        "playlistId": "PLUqOqHuQynYk",
+        "playlistName": "AI Fundamentals Decoded in 5 Minutes | codestorywithMIK",
+        "position": 11
+      }
+    ]
+  },
+  {
+    "id": "JpQaui_-a4c",
+    "title": "Maximum Bags With Full Capacity of Rocks | Leetcode 2279 | Story To Code | codestorywithMIK",
+    "url": "https://www.youtube.com/watch?v=JpQaui_-a4c",
+    "thumbnail": "https://i.ytimg.com/vi/JpQaui_-a4c/hqdefault.jpg",
+    "topics": [
+      "Unclassified"
+    ],
+    "patterns": [],
+    "leetcodeUrl": "",
+    "playlistMemberships": [
+      {
+        "playlistId": "PLZ0-JzXCE8FQ",
+        "playlistName": "Online Assessment (OA) Questions",
+        "position": 3
+      }
+    ]
+  },
+  {
+    "id": "tcOcmNHFTTM",
+    "title": "Gas Station | Leetcode 134 | Detailed Explanation | Google | Amazon | codestorywithMIK",
+    "url": "https://www.youtube.com/watch?v=tcOcmNHFTTM",
+    "thumbnail": "https://i.ytimg.com/vi/tcOcmNHFTTM/hqdefault.jpg",
+    "topics": [
+      "Unclassified"
+    ],
+    "patterns": [],
+    "leetcodeUrl": "",
+    "playlistMemberships": [
+      {
+        "playlistId": "PLZ0-JzXCE8FQ",
+        "playlistName": "Online Assessment (OA) Questions",
+        "position": 4
+      }
+    ]
+  },
+  {
+    "id": "9f1vzDFVnGA",
+    "title": "Stone Game II | Game Strategy | EASIEST Explanation | META | Leetcode 1140 | codestorywithMIK",
+    "url": "https://www.youtube.com/watch?v=9f1vzDFVnGA",
+    "thumbnail": "https://i.ytimg.com/vi/9f1vzDFVnGA/hqdefault.jpg",
+    "topics": [
+      "Unclassified"
+    ],
+    "patterns": [],
+    "leetcodeUrl": "",
+    "playlistMemberships": [
+      {
+        "playlistId": "PLZ0-JzXCE8FQ",
+        "playlistName": "Online Assessment (OA) Questions",
+        "position": 5
+      }
+    ]
+  },
+  {
+    "id": "l9E-ZcbFhDg",
+    "title": "Frog Jump | Khandaani Tareeka | Memoization | GOOGLE | AMAZON | META | Leetcode 403 | MIK",
+    "url": "https://www.youtube.com/watch?v=l9E-ZcbFhDg",
+    "thumbnail": "https://i.ytimg.com/vi/l9E-ZcbFhDg/hqdefault.jpg",
+    "topics": [
+      "Unclassified"
+    ],
+    "patterns": [],
+    "leetcodeUrl": "",
+    "playlistMemberships": [
+      {
+        "playlistId": "PLZ0-JzXCE8FQ",
+        "playlistName": "Online Assessment (OA) Questions",
+        "position": 9
+      }
+    ]
+  },
+  {
+    "id": "2hzsf3D9Xvw",
+    "title": "Minimum Number of Taps to Open to Water a Garden | Full Dry Run | ATLASSIAN | Leetcode - 1326",
+    "url": "https://www.youtube.com/watch?v=2hzsf3D9Xvw",
+    "thumbnail": "https://i.ytimg.com/vi/2hzsf3D9Xvw/hqdefault.jpg",
+    "topics": [
+      "Unclassified"
+    ],
+    "patterns": [],
+    "leetcodeUrl": "",
+    "playlistMemberships": [
+      {
+        "playlistId": "PLZ0-JzXCE8FQ",
+        "playlistName": "Online Assessment (OA) Questions",
+        "position": 11
+      }
+    ]
+  },
+  {
+    "id": "YQJLNxveyKg",
+    "title": "Poor Pigs | Maths | With Intuition | Clear Explanation | Leetcode 458 | codestorywithMIK",
+    "url": "https://www.youtube.com/watch?v=YQJLNxveyKg",
+    "thumbnail": "https://i.ytimg.com/vi/YQJLNxveyKg/hqdefault.jpg",
+    "topics": [
+      "Unclassified"
+    ],
+    "patterns": [],
+    "leetcodeUrl": "",
+    "playlistMemberships": [
+      {
+        "playlistId": "PLZ0-JzXCE8FQ",
+        "playlistName": "Online Assessment (OA) Questions",
+        "position": 13
+      },
+      {
+        "playlistId": "PLpIkg8OmuX-Js_8KIvsQskF7-RvCGg4nr",
+        "playlistName": "Maths : Popular Interview Problems",
+        "position": 14
+      }
+    ]
+  },
+  {
+    "id": "uDbr-6svYKw",
+    "title": "Bus Routes | Dry Run | Intuition | UBER | Leetcode 815 | codestorywithMIK",
+    "url": "https://www.youtube.com/watch?v=uDbr-6svYKw",
+    "thumbnail": "https://i.ytimg.com/vi/uDbr-6svYKw/hqdefault.jpg",
+    "topics": [
+      "Unclassified"
+    ],
+    "patterns": [],
+    "leetcodeUrl": "",
+    "playlistMemberships": [
+      {
+        "playlistId": "PLZ0-JzXCE8FQ",
+        "playlistName": "Online Assessment (OA) Questions",
+        "position": 14
+      },
+      {
+        "playlistId": "PLpIkg8OmuX-I_49pdy1XFY6OcATnxUrrO",
+        "playlistName": "Graphs : Popular Interview Problems",
+        "position": 39
+      }
+    ]
+  },
+  {
+    "id": "kxR52OB_I8k",
+    "title": "Minimum Cost to Hire K Workers | Brute Force | Better | Optimal | Leetcode 857 | codestorywithMIK",
+    "url": "https://www.youtube.com/watch?v=kxR52OB_I8k",
+    "thumbnail": "https://i.ytimg.com/vi/kxR52OB_I8k/hqdefault.jpg",
+    "topics": [
+      "Unclassified"
+    ],
+    "patterns": [],
+    "leetcodeUrl": "",
+    "playlistMemberships": [
+      {
+        "playlistId": "PLZ0-JzXCE8FQ",
+        "playlistName": "Online Assessment (OA) Questions",
+        "position": 17
+      }
+    ]
+  },
+  {
+    "id": "LVV5_MOzdq4",
+    "title": "Maximum Employees to Be Invited to a Meeting | Super Detailed | Leetcode 2127 | codestorywithMIK",
+    "url": "https://www.youtube.com/watch?v=LVV5_MOzdq4",
+    "thumbnail": "https://i.ytimg.com/vi/LVV5_MOzdq4/hqdefault.jpg",
+    "topics": [
+      "Unclassified"
+    ],
+    "patterns": [],
+    "leetcodeUrl": "",
+    "playlistMemberships": [
+      {
+        "playlistId": "PLZ0-JzXCE8FQ",
+        "playlistName": "Online Assessment (OA) Questions",
+        "position": 21
+      },
+      {
+        "playlistId": "PLpIkg8OmuX-I_49pdy1XFY6OcATnxUrrO",
+        "playlistName": "Graphs : Popular Interview Problems",
+        "position": 64
+      }
+    ]
+  },
+  {
+    "id": "Dw10MLHBkuE",
+    "title": "Delete Duplicate Folders in System | Super Detailed Explanation | Leetcode 1948 | codestorywithMIK",
+    "url": "https://www.youtube.com/watch?v=Dw10MLHBkuE",
+    "thumbnail": "https://i.ytimg.com/vi/Dw10MLHBkuE/hqdefault.jpg",
+    "topics": [
+      "Unclassified"
+    ],
+    "patterns": [],
+    "leetcodeUrl": "",
+    "playlistMemberships": [
+      {
+        "playlistId": "PLZ0-JzXCE8FQ",
+        "playlistName": "Online Assessment (OA) Questions",
+        "position": 22
+      }
+    ]
+  },
+  {
+    "id": "CAvYhc74Eio",
+    "title": "Maximize the Minimum Powered City | Deep Dive | Dry Run | Intuition | Leetcode 2528 | MIK",
+    "url": "https://www.youtube.com/watch?v=CAvYhc74Eio",
+    "thumbnail": "https://i.ytimg.com/vi/CAvYhc74Eio/hqdefault.jpg",
+    "topics": [
+      "Unclassified"
+    ],
+    "patterns": [],
+    "leetcodeUrl": "",
+    "playlistMemberships": [
+      {
+        "playlistId": "PLZ0-JzXCE8FQ",
+        "playlistName": "Online Assessment (OA) Questions",
+        "position": 23
+      }
+    ]
+  },
+  {
+    "id": "lP3TWBQv1zs",
+    "title": "Minimum Jumps to Reach End via Prime Teleportation | Simplified | Leetcode 3629 | codestorywithMIK",
+    "url": "https://www.youtube.com/watch?v=lP3TWBQv1zs",
+    "thumbnail": "https://i.ytimg.com/vi/lP3TWBQv1zs/hqdefault.jpg",
+    "topics": [
+      "Unclassified"
+    ],
+    "patterns": [],
+    "leetcodeUrl": "",
+    "playlistMemberships": [
+      {
+        "playlistId": "PLZ0-JzXCE8FQ",
+        "playlistName": "Online Assessment (OA) Questions",
+        "position": 25
+      },
+      {
+        "playlistId": "PLpIkg8OmuX-I_49pdy1XFY6OcATnxUrrO",
+        "playlistName": "Graphs : Popular Interview Problems",
+        "position": 90
+      }
+    ]
+  },
+  {
+    "id": "zIy0DkjsNuI",
+    "title": "Stone Game V | Simplified Explanations | Leetcode 1563 | codestorywithMIK",
+    "url": "https://www.youtube.com/watch?v=zIy0DkjsNuI",
+    "thumbnail": "https://i.ytimg.com/vi/zIy0DkjsNuI/hqdefault.jpg",
+    "topics": [
+      "Unclassified"
+    ],
+    "patterns": [],
+    "leetcodeUrl": "",
+    "playlistMemberships": [
+      {
+        "playlistId": "PLZ0-JzXCE8FQ",
+        "playlistName": "Online Assessment (OA) Questions",
+        "position": 29
+      }
+    ]
+  },
+  {
+    "id": "YQoN-z3HKI4",
+    "title": "Circle and Rectangle Overlapping | Two Simplest Ways | Visualizations | Leetcode 1401 | MIK",
+    "url": "https://www.youtube.com/watch?v=YQoN-z3HKI4",
+    "thumbnail": "https://i.ytimg.com/vi/YQoN-z3HKI4/hqdefault.jpg",
+    "topics": [
+      "Unclassified"
+    ],
+    "patterns": [],
+    "leetcodeUrl": "",
+    "playlistMemberships": [
+      {
+        "playlistId": "PLZ0-JzXCE8FQ",
+        "playlistName": "Online Assessment (OA) Questions",
+        "position": 31
+      },
+      {
+        "playlistId": "PLpIkg8OmuX-Js_8KIvsQskF7-RvCGg4nr",
+        "playlistName": "Maths : Popular Interview Problems",
+        "position": 51
+      }
+    ]
+  },
+  {
+    "id": "NCr27WYjCH4",
+    "title": "Introduction | Meet In The Middle (MITM) | Concepts & Questions - 1 | codestorywithMIK",
+    "url": "https://www.youtube.com/watch?v=NCr27WYjCH4",
+    "thumbnail": "https://i.ytimg.com/vi/NCr27WYjCH4/hqdefault.jpg",
+    "topics": [
+      "Unclassified"
+    ],
+    "patterns": [],
+    "leetcodeUrl": "",
+    "playlistMemberships": [
+      {
+        "playlistId": "PLDdmvvl73yuo",
+        "playlistName": "Meet In The Middle : Concepts & Qns",
+        "position": 0
+      }
+    ]
+  },
+  {
+    "id": "YWKib1hflGg",
+    "title": "CSES 1628 - Meet In The Middle | MITM | Concepts & Questions - 2 | codestorywithMIK",
+    "url": "https://www.youtube.com/watch?v=YWKib1hflGg",
+    "thumbnail": "https://i.ytimg.com/vi/YWKib1hflGg/hqdefault.jpg",
+    "topics": [
+      "Unclassified"
+    ],
+    "patterns": [],
+    "leetcodeUrl": "",
+    "playlistMemberships": [
+      {
+        "playlistId": "PLDdmvvl73yuo",
+        "playlistName": "Meet In The Middle : Concepts & Qns",
+        "position": 1
+      }
+    ]
+  },
+  {
+    "id": "N5Tnm9v-wuk",
+    "title": "Closest Subsequence Sum | Leetcode 1755 | Meet In The Middle | MITM | Concepts & Questions - 3 | MIK",
+    "url": "https://www.youtube.com/watch?v=N5Tnm9v-wuk",
+    "thumbnail": "https://i.ytimg.com/vi/N5Tnm9v-wuk/hqdefault.jpg",
+    "topics": [
+      "Unclassified"
+    ],
+    "patterns": [],
+    "leetcodeUrl": "",
+    "playlistMemberships": [
+      {
+        "playlistId": "PLDdmvvl73yuo",
+        "playlistName": "Meet In The Middle : Concepts & Qns",
+        "position": 2
+      }
+    ]
+  },
+  {
+    "id": "PsD0KM_UsRk",
+    "title": "Can You Answer This Java Interview Question ? == vs equals() | Small Java Dopamine - 1 | MIK",
+    "url": "https://www.youtube.com/watch?v=PsD0KM_UsRk",
+    "thumbnail": "https://i.ytimg.com/vi/PsD0KM_UsRk/hqdefault.jpg",
+    "topics": [
+      "Unclassified"
+    ],
+    "patterns": [],
+    "leetcodeUrl": "",
+    "playlistMemberships": [
+      {
+        "playlistId": "PLpIkg8OmuX-KxhK6iSmDZeisqw3PEOEU5",
+        "playlistName": "Small Java Dopamine Videos | codestorywithMIK",
+        "position": 0
+      }
+    ]
+  },
+  {
+    "id": "VNWPPZpTDoE",
+    "title": "Can You Answer This Java Interview Question ? finally Block Trap | Small Java Dopamine - 2 | MIK",
+    "url": "https://www.youtube.com/watch?v=VNWPPZpTDoE",
+    "thumbnail": "https://i.ytimg.com/vi/VNWPPZpTDoE/hqdefault.jpg",
+    "topics": [
+      "Unclassified"
+    ],
+    "patterns": [],
+    "leetcodeUrl": "",
+    "playlistMemberships": [
+      {
+        "playlistId": "PLpIkg8OmuX-KxhK6iSmDZeisqw3PEOEU5",
+        "playlistName": "Small Java Dopamine Videos | codestorywithMIK",
+        "position": 1
+      }
+    ]
+  },
+  {
+    "id": "LEubUDZv4jg",
+    "title": "Can You Answer This Java Interview Question ? Method Overloading vs Null | Small Java Dopamine \u2013 4",
+    "url": "https://www.youtube.com/watch?v=LEubUDZv4jg",
+    "thumbnail": "https://i.ytimg.com/vi/LEubUDZv4jg/hqdefault.jpg",
+    "topics": [
+      "Unclassified"
+    ],
+    "patterns": [],
+    "leetcodeUrl": "",
+    "playlistMemberships": [
+      {
+        "playlistId": "PLpIkg8OmuX-KxhK6iSmDZeisqw3PEOEU5",
+        "playlistName": "Small Java Dopamine Videos | codestorywithMIK",
+        "position": 3
+      }
+    ]
+  },
+  {
+    "id": "sWZTUroglNk",
+    "title": "Can You Answer This Java Interview Question ? Static Block Trap | Small Java Dopamine \u2013 5 | MIK",
+    "url": "https://www.youtube.com/watch?v=sWZTUroglNk",
+    "thumbnail": "https://i.ytimg.com/vi/sWZTUroglNk/hqdefault.jpg",
+    "topics": [
+      "Unclassified"
+    ],
+    "patterns": [],
+    "leetcodeUrl": "",
+    "playlistMemberships": [
+      {
+        "playlistId": "PLpIkg8OmuX-KxhK6iSmDZeisqw3PEOEU5",
+        "playlistName": "Small Java Dopamine Videos | codestorywithMIK",
+        "position": 4
+      }
+    ]
+  },
+  {
+    "id": "4ZnbE6oDd50",
+    "title": "Can You Answer This Java Interview Question ? Labeled vs Unlabeled | Small Java Dopamine \u2013 7 | MIK",
+    "url": "https://www.youtube.com/watch?v=4ZnbE6oDd50",
+    "thumbnail": "https://i.ytimg.com/vi/4ZnbE6oDd50/hqdefault.jpg",
+    "topics": [
+      "Unclassified"
+    ],
+    "patterns": [],
+    "leetcodeUrl": "",
+    "playlistMemberships": [
+      {
+        "playlistId": "PLpIkg8OmuX-KxhK6iSmDZeisqw3PEOEU5",
+        "playlistName": "Small Java Dopamine Videos | codestorywithMIK",
+        "position": 6
+      }
+    ]
+  },
+  {
+    "id": "7K829f19d0w",
+    "title": "Can You Answer This Java Interview Question ? Catch Block Order Trap | Small Java Dopamine \u2013 8 | MIK",
+    "url": "https://www.youtube.com/watch?v=7K829f19d0w",
+    "thumbnail": "https://i.ytimg.com/vi/7K829f19d0w/hqdefault.jpg",
+    "topics": [
+      "Unclassified"
+    ],
+    "patterns": [],
+    "leetcodeUrl": "",
+    "playlistMemberships": [
+      {
+        "playlistId": "PLpIkg8OmuX-KxhK6iSmDZeisqw3PEOEU5",
+        "playlistName": "Small Java Dopamine Videos | codestorywithMIK",
+        "position": 7
+      }
+    ]
+  },
+  {
+    "id": "kuilpw0gppg",
+    "title": "Can You Answer This Java Interview Question? Interface Variable Trap |Small Java Dopamine \u2013 10 | MIK",
+    "url": "https://www.youtube.com/watch?v=kuilpw0gppg",
+    "thumbnail": "https://i.ytimg.com/vi/kuilpw0gppg/hqdefault.jpg",
+    "topics": [
+      "Unclassified"
+    ],
+    "patterns": [],
+    "leetcodeUrl": "",
+    "playlistMemberships": [
+      {
+        "playlistId": "PLpIkg8OmuX-KxhK6iSmDZeisqw3PEOEU5",
+        "playlistName": "Small Java Dopamine Videos | codestorywithMIK",
+        "position": 9
+      }
+    ]
+  },
+  {
+    "id": "FDZoD9ahoYE",
+    "title": "Can You Answer This Java Interview Question? Functional Interface Trap | Small Java Dopamine \u2013 11",
+    "url": "https://www.youtube.com/watch?v=FDZoD9ahoYE",
+    "thumbnail": "https://i.ytimg.com/vi/FDZoD9ahoYE/hqdefault.jpg",
+    "topics": [
+      "Unclassified"
+    ],
+    "patterns": [],
+    "leetcodeUrl": "",
+    "playlistMemberships": [
+      {
+        "playlistId": "PLpIkg8OmuX-KxhK6iSmDZeisqw3PEOEU5",
+        "playlistName": "Small Java Dopamine Videos | codestorywithMIK",
+        "position": 10
+      }
+    ]
+  },
+  {
+    "id": "csLay5ATaLw",
+    "title": "Can You Answer This Java Interview Question? Default Method Trap | Small Java Dopamine \u2013 12 | MIK",
+    "url": "https://www.youtube.com/watch?v=csLay5ATaLw",
+    "thumbnail": "https://i.ytimg.com/vi/csLay5ATaLw/hqdefault.jpg",
+    "topics": [
+      "Unclassified"
+    ],
+    "patterns": [],
+    "leetcodeUrl": "",
+    "playlistMemberships": [
+      {
+        "playlistId": "PLpIkg8OmuX-KxhK6iSmDZeisqw3PEOEU5",
+        "playlistName": "Small Java Dopamine Videos | codestorywithMIK",
+        "position": 11
+      }
+    ]
+  },
+  {
+    "id": "4RRAsHbv1mQ",
+    "title": "Can You Answer This Java Interview Question? Static Block vs Constructor | Small Java Dopamine \u2013 13",
+    "url": "https://www.youtube.com/watch?v=4RRAsHbv1mQ",
+    "thumbnail": "https://i.ytimg.com/vi/4RRAsHbv1mQ/hqdefault.jpg",
+    "topics": [
+      "Unclassified"
+    ],
+    "patterns": [],
+    "leetcodeUrl": "",
+    "playlistMemberships": [
+      {
+        "playlistId": "PLpIkg8OmuX-KxhK6iSmDZeisqw3PEOEU5",
+        "playlistName": "Small Java Dopamine Videos | codestorywithMIK",
+        "position": 12
+      }
+    ]
+  },
+  {
+    "id": "QGDJS6W19tY",
+    "title": "Can You Answer This Java Interview Question? Constructor Order Trap | Small Java Dopamine \u2013 14 | MIK",
+    "url": "https://www.youtube.com/watch?v=QGDJS6W19tY",
+    "thumbnail": "https://i.ytimg.com/vi/QGDJS6W19tY/hqdefault.jpg",
+    "topics": [
+      "Unclassified"
+    ],
+    "patterns": [],
+    "leetcodeUrl": "",
+    "playlistMemberships": [
+      {
+        "playlistId": "PLpIkg8OmuX-KxhK6iSmDZeisqw3PEOEU5",
+        "playlistName": "Small Java Dopamine Videos | codestorywithMIK",
+        "position": 13
+      }
+    ]
+  },
+  {
+    "id": "KVaHg8yY-ms",
+    "title": "Can You Answer This Java Interview Question? Why super() Must Be First | Small Java Dopamine \u2013 15",
+    "url": "https://www.youtube.com/watch?v=KVaHg8yY-ms",
+    "thumbnail": "https://i.ytimg.com/vi/KVaHg8yY-ms/hqdefault.jpg",
+    "topics": [
+      "Unclassified"
+    ],
+    "patterns": [],
+    "leetcodeUrl": "",
+    "playlistMemberships": [
+      {
+        "playlistId": "PLpIkg8OmuX-KxhK6iSmDZeisqw3PEOEU5",
+        "playlistName": "Small Java Dopamine Videos | codestorywithMIK",
+        "position": 14
+      }
+    ]
+  },
+  {
+    "id": "pT33L7oYBEk",
+    "title": "Can You Answer This Java Interview Question? Parent = Child Trap | Small Java Dopamine \u2013 16 | MIK",
+    "url": "https://www.youtube.com/watch?v=pT33L7oYBEk",
+    "thumbnail": "https://i.ytimg.com/vi/pT33L7oYBEk/hqdefault.jpg",
+    "topics": [
+      "Unclassified"
+    ],
+    "patterns": [],
+    "leetcodeUrl": "",
+    "playlistMemberships": [
+      {
+        "playlistId": "PLpIkg8OmuX-KxhK6iSmDZeisqw3PEOEU5",
+        "playlistName": "Small Java Dopamine Videos | codestorywithMIK",
+        "position": 15
+      }
+    ]
+  },
+  {
+    "id": "OJqtadq1h8o",
+    "title": "Can You Answer This Java Interview Question? Where is super() ? | Small Java Dopamine \u2013 17 | MIK",
+    "url": "https://www.youtube.com/watch?v=OJqtadq1h8o",
+    "thumbnail": "https://i.ytimg.com/vi/OJqtadq1h8o/hqdefault.jpg",
+    "topics": [
+      "Unclassified"
+    ],
+    "patterns": [],
+    "leetcodeUrl": "",
+    "playlistMemberships": [
+      {
+        "playlistId": "PLpIkg8OmuX-KxhK6iSmDZeisqw3PEOEU5",
+        "playlistName": "Small Java Dopamine Videos | codestorywithMIK",
+        "position": 16
+      }
+    ]
+  },
+  {
+    "id": "9A02E-VkinI",
+    "title": "Can You Answer This Java Interview Question? Stream filter() Trap | Small Java Dopamine \u2013 18 | MIK",
+    "url": "https://www.youtube.com/watch?v=9A02E-VkinI",
+    "thumbnail": "https://i.ytimg.com/vi/9A02E-VkinI/hqdefault.jpg",
+    "topics": [
+      "Unclassified"
+    ],
+    "patterns": [],
+    "leetcodeUrl": "",
+    "playlistMemberships": [
+      {
+        "playlistId": "PLpIkg8OmuX-KxhK6iSmDZeisqw3PEOEU5",
+        "playlistName": "Small Java Dopamine Videos | codestorywithMIK",
+        "position": 17
+      }
+    ]
+  },
+  {
+    "id": "-F3GVjLryTE",
+    "title": "Can You Answer This Java Interview Question ? Stream Reuse Trap | Small Java Dopamine \u2013 19 | MIK",
+    "url": "https://www.youtube.com/watch?v=-F3GVjLryTE",
+    "thumbnail": "https://i.ytimg.com/vi/-F3GVjLryTE/hqdefault.jpg",
+    "topics": [
+      "Unclassified"
+    ],
+    "patterns": [],
+    "leetcodeUrl": "",
+    "playlistMemberships": [
+      {
+        "playlistId": "PLpIkg8OmuX-KxhK6iSmDZeisqw3PEOEU5",
+        "playlistName": "Small Java Dopamine Videos | codestorywithMIK",
+        "position": 18
+      }
+    ]
+  },
+  {
+    "id": "rl1TQduakTY",
+    "title": "Can You Answer This Java Interview Question ? findFirst() Stream Trap | Small Java Dopamine \u2013 20",
+    "url": "https://www.youtube.com/watch?v=rl1TQduakTY",
+    "thumbnail": "https://i.ytimg.com/vi/rl1TQduakTY/hqdefault.jpg",
+    "topics": [
+      "Unclassified"
+    ],
+    "patterns": [],
+    "leetcodeUrl": "",
+    "playlistMemberships": [
+      {
+        "playlistId": "PLpIkg8OmuX-KxhK6iSmDZeisqw3PEOEU5",
+        "playlistName": "Small Java Dopamine Videos | codestorywithMIK",
+        "position": 19
+      }
+    ]
+  },
+  {
+    "id": "HUFAHP46MYU",
+    "title": "Can You Answer This Java Interview Question ? collect() vs toList() Trap | Small Java Dopamine \u2013 21",
+    "url": "https://www.youtube.com/watch?v=HUFAHP46MYU",
+    "thumbnail": "https://i.ytimg.com/vi/HUFAHP46MYU/hqdefault.jpg",
+    "topics": [
+      "Unclassified"
+    ],
+    "patterns": [],
+    "leetcodeUrl": "",
+    "playlistMemberships": [
+      {
+        "playlistId": "PLpIkg8OmuX-KxhK6iSmDZeisqw3PEOEU5",
+        "playlistName": "Small Java Dopamine Videos | codestorywithMIK",
+        "position": 20
+      }
+    ]
+  },
+  {
+    "id": "yRyumGu_owg",
+    "title": "Introduction to Monotonic Data Structures | Roadmap | Applications | codestorywithMIK",
+    "url": "https://www.youtube.com/watch?v=yRyumGu_owg",
+    "thumbnail": "https://i.ytimg.com/vi/yRyumGu_owg/hqdefault.jpg",
+    "topics": [
+      "Unclassified"
+    ],
+    "patterns": [],
+    "leetcodeUrl": "",
+    "playlistMemberships": [
+      {
+        "playlistId": "PLpIkg8OmuX-IpUPXh3z8oeKSfRkKhjaTV",
+        "playlistName": "Monotonic Data Structures Concepts & Qns",
+        "position": 0
+      }
+    ]
+  },
+  {
+    "id": "cnOtN6T_zMY",
+    "title": "Monotonic Queue | Template | Detailed Dry Runs | Related Problems | codestorywithMIK",
+    "url": "https://www.youtube.com/watch?v=cnOtN6T_zMY",
+    "thumbnail": "https://i.ytimg.com/vi/cnOtN6T_zMY/hqdefault.jpg",
+    "topics": [
+      "Unclassified"
+    ],
+    "patterns": [],
+    "leetcodeUrl": "",
+    "playlistMemberships": [
+      {
+        "playlistId": "PLpIkg8OmuX-IpUPXh3z8oeKSfRkKhjaTV",
+        "playlistName": "Monotonic Data Structures Concepts & Qns",
+        "position": 2
+      }
+    ]
+  },
+  {
+    "id": "Gj0ze7euTTs",
+    "title": "The Imperial Delhi | Weekend Getaway | Luxury Stay | 5 Star hotel | WeekendWithMik",
+    "url": "https://www.youtube.com/watch?v=Gj0ze7euTTs",
+    "thumbnail": "https://i.ytimg.com/vi/Gj0ze7euTTs/hqdefault.jpg",
+    "topics": [
+      "Unclassified"
+    ],
+    "patterns": [],
+    "leetcodeUrl": "",
+    "playlistMemberships": [
+      {
+        "playlistId": "PLpIkg8OmuX-K5hjBkyiGWy_2Gg34Kig5a",
+        "playlistName": "WeekendWithMIK",
+        "position": 0
+      }
+    ]
+  },
+  {
+    "id": "2fA9-uhVliY",
+    "title": "Reverse First K elements of Queue | Simple | Intuitive | Amazon | GfG POTD",
+    "url": "https://www.youtube.com/watch?v=2fA9-uhVliY",
+    "thumbnail": "https://i.ytimg.com/vi/2fA9-uhVliY/hqdefault.jpg",
+    "topics": [
+      "Unclassified"
+    ],
+    "patterns": [],
+    "leetcodeUrl": "",
+    "playlistMemberships": [
+      {
+        "playlistId": "PLpIkg8OmuX-IRM2FZeMQjunc_lLAP-vQV",
+        "playlistName": "Queue Popular Interview Problems",
+        "position": 0
+      }
+    ]
+  },
+  {
+    "id": "S6MGVmkMz2c",
+    "title": "Reveal Cards In Increasing Order  | 2 Approaches | Leetcode 950 | codestorywithMIK",
+    "url": "https://www.youtube.com/watch?v=S6MGVmkMz2c",
+    "thumbnail": "https://i.ytimg.com/vi/S6MGVmkMz2c/hqdefault.jpg",
+    "topics": [
+      "Unclassified"
+    ],
+    "patterns": [],
+    "leetcodeUrl": "",
+    "playlistMemberships": [
+      {
+        "playlistId": "PLpIkg8OmuX-IRM2FZeMQjunc_lLAP-vQV",
+        "playlistName": "Queue Popular Interview Problems",
+        "position": 1
+      }
+    ]
+  },
+  {
+    "id": "Nf5aA_cxCSI",
+    "title": "DSA Sheet-1 Announcement | More To Come Soon | Stay Tuned",
+    "url": "https://www.youtube.com/watch?v=Nf5aA_cxCSI",
+    "thumbnail": "https://i.ytimg.com/vi/Nf5aA_cxCSI/hqdefault.jpg",
+    "topics": [
+      "Unclassified"
+    ],
+    "patterns": [],
+    "leetcodeUrl": "",
+    "playlistMemberships": [
+      {
+        "playlistId": "PLpIkg8OmuX-JAq3fcOSSvaZPlVN4UOohX",
+        "playlistName": "DSA Sheets Unlocked",
+        "position": 0
+      }
+    ]
+  },
+  {
+    "id": "2Jshfog1ETg",
+    "title": "Guidance | Q& A | Part-1 | Getting Started with DSA ? | Road Map",
+    "url": "https://www.youtube.com/watch?v=2Jshfog1ETg",
+    "thumbnail": "https://i.ytimg.com/vi/2Jshfog1ETg/hqdefault.jpg",
+    "topics": [
+      "Unclassified"
+    ],
+    "patterns": [],
+    "leetcodeUrl": "",
+    "playlistMemberships": [
+      {
+        "playlistId": "PLpIkg8OmuX-JVhpVCB7LQMqBc6jSc6NYR",
+        "playlistName": "Guidance | Q&A",
+        "position": 0
+      }
+    ]
+  },
+  {
+    "id": "61MtrIE7NP4",
+    "title": "How codestorywithMIK was started | Motivation | Rejections | 50K Special",
+    "url": "https://www.youtube.com/watch?v=61MtrIE7NP4",
+    "thumbnail": "https://i.ytimg.com/vi/61MtrIE7NP4/hqdefault.jpg",
+    "topics": [
+      "Unclassified"
+    ],
+    "patterns": [],
+    "leetcodeUrl": "",
+    "playlistMemberships": [
+      {
+        "playlistId": "PLpIkg8OmuX-JVhpVCB7LQMqBc6jSc6NYR",
+        "playlistName": "Guidance | Q&A",
+        "position": 1
+      }
+    ]
+  },
+  {
+    "id": "gkFxMoTJMzc",
+    "title": "2025 Placement Roadmap | How I Would Have Prepared | Year 2025 Special | Happy New Year",
+    "url": "https://www.youtube.com/watch?v=gkFxMoTJMzc",
+    "thumbnail": "https://i.ytimg.com/vi/gkFxMoTJMzc/hqdefault.jpg",
+    "topics": [
+      "Unclassified"
+    ],
+    "patterns": [],
+    "leetcodeUrl": "",
+    "playlistMemberships": [
+      {
+        "playlistId": "PLpIkg8OmuX-JVhpVCB7LQMqBc6jSc6NYR",
+        "playlistName": "Guidance | Q&A",
+        "position": 2
+      }
+    ]
+  },
+  {
+    "id": "N8XRCIFtROs",
+    "title": "Why I Will NEVER Promote Paid DSA Courses! \ud83d\udeab The Truth You Need to Know | codestorywithMIK",
+    "url": "https://www.youtube.com/watch?v=N8XRCIFtROs",
+    "thumbnail": "https://i.ytimg.com/vi/N8XRCIFtROs/hqdefault.jpg",
+    "topics": [
+      "Unclassified"
+    ],
+    "patterns": [],
+    "leetcodeUrl": "",
+    "playlistMemberships": [
+      {
+        "playlistId": "PLpIkg8OmuX-JVhpVCB7LQMqBc6jSc6NYR",
+        "playlistName": "Guidance | Q&A",
+        "position": 3
+      }
+    ]
+  },
+  {
+    "id": "_Y31ipIHqpo",
+    "title": "Struggling With Logic in Coding ? Watch This Before Your Next LeetCode Question | codestorywithMIK",
+    "url": "https://www.youtube.com/watch?v=_Y31ipIHqpo",
+    "thumbnail": "https://i.ytimg.com/vi/_Y31ipIHqpo/hqdefault.jpg",
+    "topics": [
+      "Unclassified"
+    ],
+    "patterns": [],
+    "leetcodeUrl": "",
+    "playlistMemberships": [
+      {
+        "playlistId": "PLpIkg8OmuX-JVhpVCB7LQMqBc6jSc6NYR",
+        "playlistName": "Guidance | Q&A",
+        "position": 4
+      }
+    ]
+  },
+  {
+    "id": "hhcIsxONSnE",
+    "title": "Unboxing My YouTube Silver Play Button | 100K Special Video | My Message To The Community | MIK",
+    "url": "https://www.youtube.com/watch?v=hhcIsxONSnE",
+    "thumbnail": "https://i.ytimg.com/vi/hhcIsxONSnE/hqdefault.jpg",
+    "topics": [
+      "Unclassified"
+    ],
+    "patterns": [],
+    "leetcodeUrl": "",
+    "playlistMemberships": [
+      {
+        "playlistId": "PLpIkg8OmuX-JVhpVCB7LQMqBc6jSc6NYR",
+        "playlistName": "Guidance | Q&A",
+        "position": 5
+      }
+    ]
+  },
+  {
+    "id": "d-09T3jnbyA",
+    "title": "DSA Memory Hack | Train Your Brain for Deep Focus | codestorywithMIK",
+    "url": "https://www.youtube.com/watch?v=d-09T3jnbyA",
+    "thumbnail": "https://i.ytimg.com/vi/d-09T3jnbyA/hqdefault.jpg",
+    "topics": [
+      "Unclassified"
+    ],
+    "patterns": [],
+    "leetcodeUrl": "",
+    "playlistMemberships": [
+      {
+        "playlistId": "PLpIkg8OmuX-JVhpVCB7LQMqBc6jSc6NYR",
+        "playlistName": "Guidance | Q&A",
+        "position": 6
+      }
+    ]
+  },
+  {
+    "id": "yGLTVg9U8BA",
+    "title": "Is DSA really useless in corporate life | Are we missing real reason it matters | codestorywithMIK",
+    "url": "https://www.youtube.com/watch?v=yGLTVg9U8BA",
+    "thumbnail": "https://i.ytimg.com/vi/yGLTVg9U8BA/hqdefault.jpg",
+    "topics": [
+      "Unclassified"
+    ],
+    "patterns": [],
+    "leetcodeUrl": "",
+    "playlistMemberships": [
+      {
+        "playlistId": "PLpIkg8OmuX-JVhpVCB7LQMqBc6jSc6NYR",
+        "playlistName": "Guidance | Q&A",
+        "position": 7
+      }
+    ]
+  },
+  {
+    "id": "wf55aVoPgXc",
+    "title": "From Coder to Engineer: The Ultimate Roadmap & Mindset Shift | New Year 2026 | codestorywithMIK",
+    "url": "https://www.youtube.com/watch?v=wf55aVoPgXc",
+    "thumbnail": "https://i.ytimg.com/vi/wf55aVoPgXc/hqdefault.jpg",
+    "topics": [
+      "Unclassified"
+    ],
+    "patterns": [],
+    "leetcodeUrl": "",
+    "playlistMemberships": [
+      {
+        "playlistId": "PLpIkg8OmuX-JVhpVCB7LQMqBc6jSc6NYR",
+        "playlistName": "Guidance | Q&A",
+        "position": 8
+      }
+    ]
+  },
+  {
+    "id": "9UOeG-1t2WM",
+    "title": "7 Japanese Discipline Rules That Rewire Your Brain | Science Backed | codestorywithMIK",
+    "url": "https://www.youtube.com/watch?v=9UOeG-1t2WM",
+    "thumbnail": "https://i.ytimg.com/vi/9UOeG-1t2WM/hqdefault.jpg",
+    "topics": [
+      "Unclassified"
+    ],
+    "patterns": [],
+    "leetcodeUrl": "",
+    "playlistMemberships": [
+      {
+        "playlistId": "PLpIkg8OmuX-JVhpVCB7LQMqBc6jSc6NYR",
+        "playlistName": "Guidance | Q&A",
+        "position": 9
+      }
+    ]
+  },
+  {
+    "id": "Ip5pGCHCIHk",
+    "title": "How to FORCE Your Brain to Do Hard Things | Some Powerful Tips | codestorywithMIK",
+    "url": "https://www.youtube.com/watch?v=Ip5pGCHCIHk",
+    "thumbnail": "https://i.ytimg.com/vi/Ip5pGCHCIHk/hqdefault.jpg",
+    "topics": [
+      "Unclassified"
+    ],
+    "patterns": [],
+    "leetcodeUrl": "",
+    "playlistMemberships": [
+      {
+        "playlistId": "PLpIkg8OmuX-JVhpVCB7LQMqBc6jSc6NYR",
+        "playlistName": "Guidance | Q&A",
+        "position": 10
+      }
+    ]
+  },
+  {
+    "id": "aCylFAah1z4",
+    "title": "Ugly Number | Simple Explanation | Leetcode 263 | @codestorywithMIK",
+    "url": "https://www.youtube.com/watch?v=aCylFAah1z4",
+    "thumbnail": "https://i.ytimg.com/vi/aCylFAah1z4/hqdefault.jpg",
+    "topics": [
+      "Unclassified"
+    ],
+    "patterns": [],
+    "leetcodeUrl": "",
+    "playlistMemberships": [
+      {
+        "playlistId": "PLpIkg8OmuX-Js_8KIvsQskF7-RvCGg4nr",
+        "playlistName": "Maths : Popular Interview Problems",
+        "position": 0
+      }
+    ]
+  },
+  {
+    "id": "et3dtYzVGQQ",
+    "title": "Erect the Fence -(GOOGLE) : Explanation \u2795 Live Coding",
+    "url": "https://www.youtube.com/watch?v=et3dtYzVGQQ",
+    "thumbnail": "https://i.ytimg.com/vi/et3dtYzVGQQ/hqdefault.jpg",
+    "topics": [
+      "Unclassified"
+    ],
+    "patterns": [],
+    "leetcodeUrl": "",
+    "playlistMemberships": [
+      {
+        "playlistId": "PLpIkg8OmuX-Js_8KIvsQskF7-RvCGg4nr",
+        "playlistName": "Maths : Popular Interview Problems",
+        "position": 1
+      }
+    ]
+  },
+  {
+    "id": "AzER0wuL0QY",
+    "title": "Max Points on a Line -(Google, Apple, LinkedIn, Amazon) : Explanation \u2795 Live Coding",
+    "url": "https://www.youtube.com/watch?v=AzER0wuL0QY",
+    "thumbnail": "https://i.ytimg.com/vi/AzER0wuL0QY/hqdefault.jpg",
+    "topics": [
+      "Unclassified"
+    ],
+    "patterns": [],
+    "leetcodeUrl": "",
+    "playlistMemberships": [
+      {
+        "playlistId": "PLpIkg8OmuX-Js_8KIvsQskF7-RvCGg4nr",
+        "playlistName": "Maths : Popular Interview Problems",
+        "position": 2
+      }
+    ]
+  },
+  {
+    "id": "urZ7Jj2UXp0",
+    "title": "Add Digits | With Proof | (MICROSOFT, ADOBE) | Leetcode-258 | Live Code + Explanation",
+    "url": "https://www.youtube.com/watch?v=urZ7Jj2UXp0",
+    "thumbnail": "https://i.ytimg.com/vi/urZ7Jj2UXp0/hqdefault.jpg",
+    "topics": [
+      "Unclassified"
+    ],
+    "patterns": [],
+    "leetcodeUrl": "",
+    "playlistMemberships": [
+      {
+        "playlistId": "PLpIkg8OmuX-Js_8KIvsQskF7-RvCGg4nr",
+        "playlistName": "Maths : Popular Interview Problems",
+        "position": 3
+      }
+    ]
+  },
+  {
+    "id": "q-7aoEILGb0",
+    "title": "Bulb Switcher | With Intuition | AMAZON | Leetcode 319 | codestorywithMIK",
+    "url": "https://www.youtube.com/watch?v=q-7aoEILGb0",
+    "thumbnail": "https://i.ytimg.com/vi/q-7aoEILGb0/hqdefault.jpg",
+    "topics": [
+      "Unclassified"
+    ],
+    "patterns": [],
+    "leetcodeUrl": "",
+    "playlistMemberships": [
+      {
+        "playlistId": "PLpIkg8OmuX-Js_8KIvsQskF7-RvCGg4nr",
+        "playlistName": "Maths : Popular Interview Problems",
+        "position": 4
+      }
+    ]
+  },
+  {
+    "id": "x19SmqQbhWk",
+    "title": "New 21 Game | With Maths Logic | GOOGLE | Leetcode-837 | codestorywithMIK",
+    "url": "https://www.youtube.com/watch?v=x19SmqQbhWk",
+    "thumbnail": "https://i.ytimg.com/vi/x19SmqQbhWk/hqdefault.jpg",
+    "topics": [
+      "Unclassified"
+    ],
+    "patterns": [],
+    "leetcodeUrl": "",
+    "playlistMemberships": [
+      {
+        "playlistId": "PLpIkg8OmuX-Js_8KIvsQskF7-RvCGg4nr",
+        "playlistName": "Maths : Popular Interview Problems",
+        "position": 5
+      }
+    ]
+  },
+  {
+    "id": "ZG2ZYd7U03s",
+    "title": "Check If It Is a Straight Line | AMAZON | Leetcode-1232 | Explanation \u2795 Live Coding",
+    "url": "https://www.youtube.com/watch?v=ZG2ZYd7U03s",
+    "thumbnail": "https://i.ytimg.com/vi/ZG2ZYd7U03s/hqdefault.jpg",
+    "topics": [
+      "Unclassified"
+    ],
+    "patterns": [],
+    "leetcodeUrl": "",
+    "playlistMemberships": [
+      {
+        "playlistId": "PLpIkg8OmuX-Js_8KIvsQskF7-RvCGg4nr",
+        "playlistName": "Maths : Popular Interview Problems",
+        "position": 6
+      }
+    ]
+  },
+  {
+    "id": "RgeDl_pjWog",
+    "title": "Can Make Arithmetic Progression From Sequence | 2 Approaches | GOOGLE | Leetcode-1502",
+    "url": "https://www.youtube.com/watch?v=RgeDl_pjWog",
+    "thumbnail": "https://i.ytimg.com/vi/RgeDl_pjWog/hqdefault.jpg",
+    "topics": [
+      "Unclassified"
+    ],
+    "patterns": [],
+    "leetcodeUrl": "",
+    "playlistMemberships": [
+      {
+        "playlistId": "PLpIkg8OmuX-Js_8KIvsQskF7-RvCGg4nr",
+        "playlistName": "Maths : Popular Interview Problems",
+        "position": 7
+      }
+    ]
+  },
+  {
+    "id": "cA68tbKhoIQ",
+    "title": "Can Make Arithmetic Progression From Sequence | O(1) Space | GOOGLE | Leetcode-1502 | Explanation",
+    "url": "https://www.youtube.com/watch?v=cA68tbKhoIQ",
+    "thumbnail": "https://i.ytimg.com/vi/cA68tbKhoIQ/hqdefault.jpg",
+    "topics": [
+      "Unclassified"
+    ],
+    "patterns": [],
+    "leetcodeUrl": "",
+    "playlistMemberships": [
+      {
+        "playlistId": "PLpIkg8OmuX-Js_8KIvsQskF7-RvCGg4nr",
+        "playlistName": "Maths : Popular Interview Problems",
+        "position": 8
+      }
+    ]
+  },
+  {
+    "id": "7wcJXZoGKMI",
+    "title": "Pow(x, n) | Reasoning | Dry Run | LINKEDIN | AMAZON | Leetcode-50 | Live Code + Explanation",
+    "url": "https://www.youtube.com/watch?v=7wcJXZoGKMI",
+    "thumbnail": "https://i.ytimg.com/vi/7wcJXZoGKMI/hqdefault.jpg",
+    "topics": [
+      "Unclassified"
+    ],
+    "patterns": [],
+    "leetcodeUrl": "",
+    "playlistMemberships": [
+      {
+        "playlistId": "PLpIkg8OmuX-Js_8KIvsQskF7-RvCGg4nr",
+        "playlistName": "Maths : Popular Interview Problems",
+        "position": 10
+      }
+    ]
+  },
+  {
+    "id": "8QfC0elqK1o",
+    "title": "Excel Sheet Column Title | Made it simple | Dry Run | Leetcode-168 | Meta | Microsoft | Explanation",
+    "url": "https://www.youtube.com/watch?v=8QfC0elqK1o",
+    "thumbnail": "https://i.ytimg.com/vi/8QfC0elqK1o/hqdefault.jpg",
+    "topics": [
+      "Unclassified"
+    ],
+    "patterns": [],
+    "leetcodeUrl": "",
+    "playlistMemberships": [
+      {
+        "playlistId": "PLpIkg8OmuX-Js_8KIvsQskF7-RvCGg4nr",
+        "playlistName": "Maths : Popular Interview Problems",
+        "position": 11
+      }
+    ]
+  },
+  {
+    "id": "JlBSoswl87c",
+    "title": "Count All Valid Pickup and Delivery Options | CLEAR INTUITION | META | Leetcode - 1359",
+    "url": "https://www.youtube.com/watch?v=JlBSoswl87c",
+    "thumbnail": "https://i.ytimg.com/vi/JlBSoswl87c/hqdefault.jpg",
+    "topics": [
+      "Unclassified"
+    ],
+    "patterns": [],
+    "leetcodeUrl": "",
+    "playlistMemberships": [
+      {
+        "playlistId": "PLpIkg8OmuX-Js_8KIvsQskF7-RvCGg4nr",
+        "playlistName": "Maths : Popular Interview Problems",
+        "position": 12
+      }
+    ]
+  },
+  {
+    "id": "1k5-LnJlH78",
+    "title": "Determine if a Cell Is Reachable at a Given Time | Intuition | Math | Leetcode - 2849",
+    "url": "https://www.youtube.com/watch?v=1k5-LnJlH78",
+    "thumbnail": "https://i.ytimg.com/vi/1k5-LnJlH78/hqdefault.jpg",
+    "topics": [
+      "Unclassified"
+    ],
+    "patterns": [],
+    "leetcodeUrl": "",
+    "playlistMemberships": [
+      {
+        "playlistId": "PLpIkg8OmuX-Js_8KIvsQskF7-RvCGg4nr",
+        "playlistName": "Maths : Popular Interview Problems",
+        "position": 15
+      }
+    ]
+  },
+  {
+    "id": "_76B629_qas",
+    "title": "Minimum Time Visiting All Points | Simple Intuition | Leetcode 1266 | codestorywithMIK",
+    "url": "https://www.youtube.com/watch?v=_76B629_qas",
+    "thumbnail": "https://i.ytimg.com/vi/_76B629_qas/hqdefault.jpg",
+    "topics": [
+      "Unclassified"
+    ],
+    "patterns": [],
+    "leetcodeUrl": "",
+    "playlistMemberships": [
+      {
+        "playlistId": "PLpIkg8OmuX-Js_8KIvsQskF7-RvCGg4nr",
+        "playlistName": "Maths : Popular Interview Problems",
+        "position": 16
+      }
+    ]
+  },
+  {
+    "id": "TAmv6Csq3Ss",
+    "title": "Calculate Money in Leetcode Bank | 2 Approaches | O(n) | O(1) | Leetcode 1716",
+    "url": "https://www.youtube.com/watch?v=TAmv6Csq3Ss",
+    "thumbnail": "https://i.ytimg.com/vi/TAmv6Csq3Ss/hqdefault.jpg",
+    "topics": [
+      "Unclassified"
+    ],
+    "patterns": [],
+    "leetcodeUrl": "",
+    "playlistMemberships": [
+      {
+        "playlistId": "PLpIkg8OmuX-Js_8KIvsQskF7-RvCGg4nr",
+        "playlistName": "Maths : Popular Interview Problems",
+        "position": 17
+      }
+    ]
+  },
+  {
+    "id": "-ZKUZU7s5Kw",
+    "title": "Techfest and the Queue | Simplest Explanation | GFG POTD",
+    "url": "https://www.youtube.com/watch?v=-ZKUZU7s5Kw",
+    "thumbnail": "https://i.ytimg.com/vi/-ZKUZU7s5Kw/hqdefault.jpg",
+    "topics": [
+      "Unclassified"
+    ],
+    "patterns": [],
+    "leetcodeUrl": "",
+    "playlistMemberships": [
+      {
+        "playlistId": "PLpIkg8OmuX-Js_8KIvsQskF7-RvCGg4nr",
+        "playlistName": "Maths : Popular Interview Problems",
+        "position": 18
+      }
+    ]
+  },
+  {
+    "id": "cPaq3AABkLc",
+    "title": "Find the Pivot Integer | 5 Approaches | Easy Explanation | Leetcode 2485 | codestorywithMIK",
+    "url": "https://www.youtube.com/watch?v=cPaq3AABkLc",
+    "thumbnail": "https://i.ytimg.com/vi/cPaq3AABkLc/hqdefault.jpg",
+    "topics": [
+      "Unclassified"
+    ],
+    "patterns": [],
+    "leetcodeUrl": "",
+    "playlistMemberships": [
+      {
+        "playlistId": "PLpIkg8OmuX-Js_8KIvsQskF7-RvCGg4nr",
+        "playlistName": "Maths : Popular Interview Problems",
+        "position": 19
+      }
+    ]
+  },
+  {
+    "id": "BpotFrERzP4",
+    "title": "Check if Number is a Sum of Powers of Three | Maths Proof | 3 Ways | Leetcode 1780 |codestorywithMIK",
+    "url": "https://www.youtube.com/watch?v=BpotFrERzP4",
+    "thumbnail": "https://i.ytimg.com/vi/BpotFrERzP4/hqdefault.jpg",
+    "topics": [
+      "Unclassified"
+    ],
+    "patterns": [],
+    "leetcodeUrl": "",
+    "playlistMemberships": [
+      {
+        "playlistId": "PLpIkg8OmuX-Js_8KIvsQskF7-RvCGg4nr",
+        "playlistName": "Maths : Popular Interview Problems",
+        "position": 20
+      }
+    ]
+  },
+  {
+    "id": "LakDs5OBiGM",
+    "title": "Count Total Number of Colored Cells | Maths Proof | 2 Approaches | Leetcode 2579 | codestorywithMIK",
+    "url": "https://www.youtube.com/watch?v=LakDs5OBiGM",
+    "thumbnail": "https://i.ytimg.com/vi/LakDs5OBiGM/hqdefault.jpg",
+    "topics": [
+      "Unclassified"
+    ],
+    "patterns": [],
+    "leetcodeUrl": "",
+    "playlistMemberships": [
+      {
+        "playlistId": "PLpIkg8OmuX-Js_8KIvsQskF7-RvCGg4nr",
+        "playlistName": "Maths : Popular Interview Problems",
+        "position": 21
+      }
+    ]
+  },
+  {
+    "id": "fwKTSOUvzaE",
+    "title": "Closest Prime Numbers in Range | 2 Detailed Approaches | Leetcode 2523 | codestorywithMIK",
+    "url": "https://www.youtube.com/watch?v=fwKTSOUvzaE",
+    "thumbnail": "https://i.ytimg.com/vi/fwKTSOUvzaE/hqdefault.jpg",
+    "topics": [
+      "Unclassified"
+    ],
+    "patterns": [],
+    "leetcodeUrl": "",
+    "playlistMemberships": [
+      {
+        "playlistId": "PLpIkg8OmuX-Js_8KIvsQskF7-RvCGg4nr",
+        "playlistName": "Maths : Popular Interview Problems",
+        "position": 22
+      }
+    ]
+  },
+  {
+    "id": "DX4zng-0pLE",
+    "title": "Apply Operations to Maximize Score | Super Detailed Approach For Beginners | Leetcode 2818 | MIK",
+    "url": "https://www.youtube.com/watch?v=DX4zng-0pLE",
+    "thumbnail": "https://i.ytimg.com/vi/DX4zng-0pLE/hqdefault.jpg",
+    "topics": [
+      "Unclassified"
+    ],
+    "patterns": [],
+    "leetcodeUrl": "",
+    "playlistMemberships": [
+      {
+        "playlistId": "PLpIkg8OmuX-Js_8KIvsQskF7-RvCGg4nr",
+        "playlistName": "Maths : Popular Interview Problems",
+        "position": 24
+      }
+    ]
+  },
+  {
+    "id": "4I1c9esy54s",
+    "title": "Find the Count of Good Integers | Detailed Approach | Step By Step | Leetcode 3272 |codestorywithMIK",
+    "url": "https://www.youtube.com/watch?v=4I1c9esy54s",
+    "thumbnail": "https://i.ytimg.com/vi/4I1c9esy54s/hqdefault.jpg",
+    "topics": [
+      "Unclassified"
+    ],
+    "patterns": [],
+    "leetcodeUrl": "",
+    "playlistMemberships": [
+      {
+        "playlistId": "PLpIkg8OmuX-Js_8KIvsQskF7-RvCGg4nr",
+        "playlistName": "Maths : Popular Interview Problems",
+        "position": 25
+      }
+    ]
+  },
+  {
+    "id": "rYLRgdj0n4s",
+    "title": "Count Good Numbers | Simple Explanation | Leetcode 1922 | codestorywithMIK",
+    "url": "https://www.youtube.com/watch?v=rYLRgdj0n4s",
+    "thumbnail": "https://i.ytimg.com/vi/rYLRgdj0n4s/hqdefault.jpg",
+    "topics": [
+      "Unclassified"
+    ],
+    "patterns": [],
+    "leetcodeUrl": "",
+    "playlistMemberships": [
+      {
+        "playlistId": "PLpIkg8OmuX-Js_8KIvsQskF7-RvCGg4nr",
+        "playlistName": "Maths : Popular Interview Problems",
+        "position": 26
+      }
+    ]
+  },
+  {
+    "id": "ednfb3I1qBo",
+    "title": "Count the Hidden Sequences | Detailed Explanation | Maths | Leetcode 2145 | codestorywithMIK",
+    "url": "https://www.youtube.com/watch?v=ednfb3I1qBo",
+    "thumbnail": "https://i.ytimg.com/vi/ednfb3I1qBo/hqdefault.jpg",
+    "topics": [
+      "Unclassified"
+    ],
+    "patterns": [],
+    "leetcodeUrl": "",
+    "playlistMemberships": [
+      {
+        "playlistId": "PLpIkg8OmuX-Js_8KIvsQskF7-RvCGg4nr",
+        "playlistName": "Maths : Popular Interview Problems",
+        "position": 27
+      }
+    ]
+  },
+  {
+    "id": "eL_3cDp0zjE",
+    "title": "Distribute Candies Among Children II | 4 Approaches | Detailed | Leetcode 2929 | codestorywithMIK",
+    "url": "https://www.youtube.com/watch?v=eL_3cDp0zjE",
+    "thumbnail": "https://i.ytimg.com/vi/eL_3cDp0zjE/hqdefault.jpg",
+    "topics": [
+      "Unclassified"
+    ],
+    "patterns": [],
+    "leetcodeUrl": "",
+    "playlistMemberships": [
+      {
+        "playlistId": "PLpIkg8OmuX-Js_8KIvsQskF7-RvCGg4nr",
+        "playlistName": "Maths : Popular Interview Problems",
+        "position": 30
+      }
+    ]
+  },
+  {
+    "id": "j_cFgoSJqDQ",
+    "title": "Sum of k-Mirror Numbers | Super Detailed | Minute Details | Leetcode 2081 | codestorywithMIK",
+    "url": "https://www.youtube.com/watch?v=j_cFgoSJqDQ",
+    "thumbnail": "https://i.ytimg.com/vi/j_cFgoSJqDQ/hqdefault.jpg",
+    "topics": [
+      "Unclassified"
+    ],
+    "patterns": [],
+    "leetcodeUrl": "",
+    "playlistMemberships": [
+      {
+        "playlistId": "PLpIkg8OmuX-Js_8KIvsQskF7-RvCGg4nr",
+        "playlistName": "Maths : Popular Interview Problems",
+        "position": 32
+      }
+    ]
+  },
+  {
+    "id": "8PuV3IvUgk8",
+    "title": "Alice and Bob Playing Flower Game | Simple Math | Leetcode 3021 | codestorywithMIK",
+    "url": "https://www.youtube.com/watch?v=8PuV3IvUgk8",
+    "thumbnail": "https://i.ytimg.com/vi/8PuV3IvUgk8/hqdefault.jpg",
+    "topics": [
+      "Unclassified"
+    ],
+    "patterns": [],
+    "leetcodeUrl": "",
+    "playlistMemberships": [
+      {
+        "playlistId": "PLpIkg8OmuX-Js_8KIvsQskF7-RvCGg4nr",
+        "playlistName": "Maths : Popular Interview Problems",
+        "position": 33
+      }
+    ]
+  },
+  {
+    "id": "YLKbecs9LIU",
+    "title": "Minimum Operations to Make the Integer Zero | 2 Ways | Math Proof | Leetcode 2749 | codestorywithMIK",
+    "url": "https://www.youtube.com/watch?v=YLKbecs9LIU",
+    "thumbnail": "https://i.ytimg.com/vi/YLKbecs9LIU/hqdefault.jpg",
+    "topics": [
+      "Unclassified"
+    ],
+    "patterns": [],
+    "leetcodeUrl": "",
+    "playlistMemberships": [
+      {
+        "playlistId": "PLpIkg8OmuX-Js_8KIvsQskF7-RvCGg4nr",
+        "playlistName": "Maths : Popular Interview Problems",
+        "position": 34
+      }
+    ]
+  },
+  {
+    "id": "FDsgahPLENw",
+    "title": "Fraction to Recurring Decimal | Simple School Mathematics | Leetcode 166 | codestorywithMIK",
+    "url": "https://www.youtube.com/watch?v=FDsgahPLENw",
+    "thumbnail": "https://i.ytimg.com/vi/FDsgahPLENw/hqdefault.jpg",
+    "topics": [
+      "Unclassified"
+    ],
+    "patterns": [],
+    "leetcodeUrl": "",
+    "playlistMemberships": [
+      {
+        "playlistId": "PLpIkg8OmuX-Js_8KIvsQskF7-RvCGg4nr",
+        "playlistName": "Maths : Popular Interview Problems",
+        "position": 35
+      }
+    ]
+  },
+  {
+    "id": "S-y-PphOh2Q",
+    "title": "Smallest Missing Non-negative Integer After Operations | Simple observation | Leetcode 2598 | MIK",
+    "url": "https://www.youtube.com/watch?v=S-y-PphOh2Q",
+    "thumbnail": "https://i.ytimg.com/vi/S-y-PphOh2Q/hqdefault.jpg",
+    "topics": [
+      "Unclassified"
+    ],
+    "patterns": [],
+    "leetcodeUrl": "",
+    "playlistMemberships": [
+      {
+        "playlistId": "PLpIkg8OmuX-Js_8KIvsQskF7-RvCGg4nr",
+        "playlistName": "Maths : Popular Interview Problems",
+        "position": 36
+      }
+    ]
+  },
+  {
+    "id": "yqCSa29Ugxc",
+    "title": "Smallest Integer Divisible by K | Using already Studied Concept | Leetcode 1015 | codestorywithMIK",
+    "url": "https://www.youtube.com/watch?v=yqCSa29Ugxc",
+    "thumbnail": "https://i.ytimg.com/vi/yqCSa29Ugxc/hqdefault.jpg",
+    "topics": [
+      "Unclassified"
+    ],
+    "patterns": [],
+    "leetcodeUrl": "",
+    "playlistMemberships": [
+      {
+        "playlistId": "PLpIkg8OmuX-Js_8KIvsQskF7-RvCGg4nr",
+        "playlistName": "Maths : Popular Interview Problems",
+        "position": 37
+      }
+    ]
+  },
+  {
+    "id": "YI5ALyXyv_Q",
+    "title": "Count Number of Trapezoids I | Simplest Explanation | Detailed | Leetcode 3623 | codestorywithMIK",
+    "url": "https://www.youtube.com/watch?v=YI5ALyXyv_Q",
+    "thumbnail": "https://i.ytimg.com/vi/YI5ALyXyv_Q/hqdefault.jpg",
+    "topics": [
+      "Unclassified"
+    ],
+    "patterns": [],
+    "leetcodeUrl": "",
+    "playlistMemberships": [
+      {
+        "playlistId": "PLpIkg8OmuX-Js_8KIvsQskF7-RvCGg4nr",
+        "playlistName": "Maths : Popular Interview Problems",
+        "position": 38
+      }
+    ]
+  },
+  {
+    "id": "AvF_T2a1zBY",
+    "title": "Count Number of Trapezoids II | Detailed in Simple Words | Leetcode 3625 | codestorywithMIK",
+    "url": "https://www.youtube.com/watch?v=AvF_T2a1zBY",
+    "thumbnail": "https://i.ytimg.com/vi/AvF_T2a1zBY/hqdefault.jpg",
+    "topics": [
+      "Unclassified"
+    ],
+    "patterns": [],
+    "leetcodeUrl": "",
+    "playlistMemberships": [
+      {
+        "playlistId": "PLpIkg8OmuX-Js_8KIvsQskF7-RvCGg4nr",
+        "playlistName": "Maths : Popular Interview Problems",
+        "position": 39
+      }
+    ]
+  },
+  {
+    "id": "MOYYok4_e0I",
+    "title": "Four Divisors | Simplest Explanation | Dry Run | Straight Forward | Leetcode 1390 | codestorywithMIK",
+    "url": "https://www.youtube.com/watch?v=MOYYok4_e0I",
+    "thumbnail": "https://i.ytimg.com/vi/MOYYok4_e0I/hqdefault.jpg",
+    "topics": [
+      "Unclassified"
+    ],
+    "patterns": [],
+    "leetcodeUrl": "",
+    "playlistMemberships": [
+      {
+        "playlistId": "PLpIkg8OmuX-Js_8KIvsQskF7-RvCGg4nr",
+        "playlistName": "Maths : Popular Interview Problems",
+        "position": 41
+      }
+    ]
+  },
+  {
+    "id": "Py-QkipMstQ",
+    "title": "Find the Largest Area of Square Inside Two Rectangles | Simple | Intuitive | Leetcode 3047 | MIK",
+    "url": "https://www.youtube.com/watch?v=Py-QkipMstQ",
+    "thumbnail": "https://i.ytimg.com/vi/Py-QkipMstQ/hqdefault.jpg",
+    "topics": [
+      "Unclassified"
+    ],
+    "patterns": [],
+    "leetcodeUrl": "",
+    "playlistMemberships": [
+      {
+        "playlistId": "PLpIkg8OmuX-Js_8KIvsQskF7-RvCGg4nr",
+        "playlistName": "Maths : Popular Interview Problems",
+        "position": 42
+      }
+    ]
+  },
+  {
+    "id": "O306K1S7A8U",
+    "title": "Fancy Sequence | Made Super Simple | Intuitive | Detailed | Leetcode 1622 | codestorywithMIK",
+    "url": "https://www.youtube.com/watch?v=O306K1S7A8U",
+    "thumbnail": "https://i.ytimg.com/vi/O306K1S7A8U/hqdefault.jpg",
+    "topics": [
+      "Unclassified"
+    ],
+    "patterns": [],
+    "leetcodeUrl": "",
+    "playlistMemberships": [
+      {
+        "playlistId": "PLpIkg8OmuX-Js_8KIvsQskF7-RvCGg4nr",
+        "playlistName": "Maths : Popular Interview Problems",
+        "position": 43
+      }
+    ]
+  },
+  {
+    "id": "rPbjKtn3vOg",
+    "title": "Total Waviness of Numbers in Range I | Simple | Leetcode 3751 | codestorywithMIK",
+    "url": "https://www.youtube.com/watch?v=rPbjKtn3vOg",
+    "thumbnail": "https://i.ytimg.com/vi/rPbjKtn3vOg/hqdefault.jpg",
+    "topics": [
+      "Unclassified"
+    ],
+    "patterns": [],
+    "leetcodeUrl": "",
+    "playlistMemberships": [
+      {
+        "playlistId": "PLpIkg8OmuX-Js_8KIvsQskF7-RvCGg4nr",
+        "playlistName": "Maths : Popular Interview Problems",
+        "position": 44
+      }
+    ]
+  },
+  {
+    "id": "VQ2I1vn21iA",
+    "title": "Number of Ways to Assign Edge Weights I | Simplified | Leetcode 3558 | codestorywithMIK",
+    "url": "https://www.youtube.com/watch?v=VQ2I1vn21iA",
+    "thumbnail": "https://i.ytimg.com/vi/VQ2I1vn21iA/hqdefault.jpg",
+    "topics": [
+      "Unclassified"
+    ],
+    "patterns": [],
+    "leetcodeUrl": "",
+    "playlistMemberships": [
+      {
+        "playlistId": "PLpIkg8OmuX-Js_8KIvsQskF7-RvCGg4nr",
+        "playlistName": "Maths : Popular Interview Problems",
+        "position": 45
+      }
+    ]
+  },
+  {
+    "id": "OTdZRJsNRtE",
+    "title": "Smallest Palindromic Rearrangement II | Deep Dive | Intuition | Dry Run | Leetcode 3518 | MIK",
+    "url": "https://www.youtube.com/watch?v=OTdZRJsNRtE",
+    "thumbnail": "https://i.ytimg.com/vi/OTdZRJsNRtE/hqdefault.jpg",
+    "topics": [
+      "Unclassified"
+    ],
+    "patterns": [],
+    "leetcodeUrl": "",
+    "playlistMemberships": [
+      {
+        "playlistId": "PLpIkg8OmuX-Js_8KIvsQskF7-RvCGg4nr",
+        "playlistName": "Maths : Popular Interview Problems",
+        "position": 47
+      }
+    ]
+  },
+  {
+    "id": "lgYlM6MLUyU",
+    "title": "Count Commas in Range II | Two Approaches | Leetcode 3871 | codestorywithMIK",
+    "url": "https://www.youtube.com/watch?v=lgYlM6MLUyU",
+    "thumbnail": "https://i.ytimg.com/vi/lgYlM6MLUyU/hqdefault.jpg",
+    "topics": [
+      "Unclassified"
+    ],
+    "patterns": [],
+    "leetcodeUrl": "",
+    "playlistMemberships": [
+      {
+        "playlistId": "PLpIkg8OmuX-Js_8KIvsQskF7-RvCGg4nr",
+        "playlistName": "Maths : Popular Interview Problems",
+        "position": 50
+      }
+    ]
+  },
+  {
+    "id": "aS5f4-fnbPw",
+    "title": "Ugly Number III | Detailed for beginners | Dry Run | Leetcode 1201 | @codestorywithMIK",
+    "url": "https://www.youtube.com/watch?v=aS5f4-fnbPw",
+    "thumbnail": "https://i.ytimg.com/vi/aS5f4-fnbPw/hqdefault.jpg",
+    "topics": [
+      "Unclassified"
+    ],
+    "patterns": [],
+    "leetcodeUrl": "",
+    "playlistMemberships": [
+      {
+        "playlistId": "PLpIkg8OmuX-Js_8KIvsQskF7-RvCGg4nr",
+        "playlistName": "Maths : Popular Interview Problems",
+        "position": 53
+      }
+    ]
+  },
+  {
+    "id": "ftwfCDc3IpE",
+    "title": "Introduction - Why & what ?",
+    "url": "https://www.youtube.com/watch?v=ftwfCDc3IpE",
+    "thumbnail": "https://i.ytimg.com/vi/ftwfCDc3IpE/hqdefault.jpg",
+    "topics": [
+      "Unclassified"
+    ],
+    "patterns": [],
+    "leetcodeUrl": "",
+    "playlistMemberships": [
+      {
+        "playlistId": "PLpIkg8OmuX-KiAbBKuNidN-c66aHwBh3t",
+        "playlistName": "System Design in Funny And Entertaining Way - (Hindi)",
+        "position": 0
+      }
+    ]
+  },
+  {
+    "id": "j0oGDURDzsk",
+    "title": "Single Server Setup",
+    "url": "https://www.youtube.com/watch?v=j0oGDURDzsk",
+    "thumbnail": "https://i.ytimg.com/vi/j0oGDURDzsk/hqdefault.jpg",
+    "topics": [
+      "Unclassified"
+    ],
+    "patterns": [],
+    "leetcodeUrl": "",
+    "playlistMemberships": [
+      {
+        "playlistId": "PLpIkg8OmuX-KiAbBKuNidN-c66aHwBh3t",
+        "playlistName": "System Design in Funny And Entertaining Way - (Hindi)",
+        "position": 1
+      }
+    ]
+  },
+  {
+    "id": "FMDUgOAOk14",
+    "title": "Database & Multiple Servers",
+    "url": "https://www.youtube.com/watch?v=FMDUgOAOk14",
+    "thumbnail": "https://i.ytimg.com/vi/FMDUgOAOk14/hqdefault.jpg",
+    "topics": [
+      "Unclassified"
+    ],
+    "patterns": [],
+    "leetcodeUrl": "",
+    "playlistMemberships": [
+      {
+        "playlistId": "PLpIkg8OmuX-KiAbBKuNidN-c66aHwBh3t",
+        "playlistName": "System Design in Funny And Entertaining Way - (Hindi)",
+        "position": 2
+      }
+    ]
+  },
+  {
+    "id": "QoHEAFGK-7Y",
+    "title": "Which Database to use ?",
+    "url": "https://www.youtube.com/watch?v=QoHEAFGK-7Y",
+    "thumbnail": "https://i.ytimg.com/vi/QoHEAFGK-7Y/hqdefault.jpg",
+    "topics": [
+      "Unclassified"
+    ],
+    "patterns": [],
+    "leetcodeUrl": "",
+    "playlistMemberships": [
+      {
+        "playlistId": "PLpIkg8OmuX-KiAbBKuNidN-c66aHwBh3t",
+        "playlistName": "System Design in Funny And Entertaining Way - (Hindi)",
+        "position": 3
+      }
+    ]
+  },
+  {
+    "id": "U5wenrkP-Zo",
+    "title": "Vertical Scaling vs Horizontal Scaling",
+    "url": "https://www.youtube.com/watch?v=U5wenrkP-Zo",
+    "thumbnail": "https://i.ytimg.com/vi/U5wenrkP-Zo/hqdefault.jpg",
+    "topics": [
+      "Unclassified"
+    ],
+    "patterns": [],
+    "leetcodeUrl": "",
+    "playlistMemberships": [
+      {
+        "playlistId": "PLpIkg8OmuX-KiAbBKuNidN-c66aHwBh3t",
+        "playlistName": "System Design in Funny And Entertaining Way - (Hindi)",
+        "position": 4
+      }
+    ]
+  },
+  {
+    "id": "7WmDS4om_AE",
+    "title": "Load Balancer \u2696\ufe0f",
+    "url": "https://www.youtube.com/watch?v=7WmDS4om_AE",
+    "thumbnail": "https://i.ytimg.com/vi/7WmDS4om_AE/hqdefault.jpg",
+    "topics": [
+      "Unclassified"
+    ],
+    "patterns": [],
+    "leetcodeUrl": "",
+    "playlistMemberships": [
+      {
+        "playlistId": "PLpIkg8OmuX-KiAbBKuNidN-c66aHwBh3t",
+        "playlistName": "System Design in Funny And Entertaining Way - (Hindi)",
+        "position": 5
+      }
+    ]
+  },
+  {
+    "id": "VHqEnFS4qpw",
+    "title": "Database Replication \ud83d\udcbf\ud83d\udcbf\ud83d\udcda\ud83d\udcd6\ud83d\udcd2",
+    "url": "https://www.youtube.com/watch?v=VHqEnFS4qpw",
+    "thumbnail": "https://i.ytimg.com/vi/VHqEnFS4qpw/hqdefault.jpg",
+    "topics": [
+      "Unclassified"
+    ],
+    "patterns": [],
+    "leetcodeUrl": "",
+    "playlistMemberships": [
+      {
+        "playlistId": "PLpIkg8OmuX-KiAbBKuNidN-c66aHwBh3t",
+        "playlistName": "System Design in Funny And Entertaining Way - (Hindi)",
+        "position": 6
+      }
+    ]
+  },
+  {
+    "id": "Q4INr5u6r58",
+    "title": "Caching",
+    "url": "https://www.youtube.com/watch?v=Q4INr5u6r58",
+    "thumbnail": "https://i.ytimg.com/vi/Q4INr5u6r58/hqdefault.jpg",
+    "topics": [
+      "Unclassified"
+    ],
+    "patterns": [],
+    "leetcodeUrl": "",
+    "playlistMemberships": [
+      {
+        "playlistId": "PLpIkg8OmuX-KiAbBKuNidN-c66aHwBh3t",
+        "playlistName": "System Design in Funny And Entertaining Way - (Hindi)",
+        "position": 7
+      }
+    ]
+  },
+  {
+    "id": "D_ZcZLosnck",
+    "title": "CDN (Content Delivery Network) \ud83d\ude9a\ud83d\udce6",
+    "url": "https://www.youtube.com/watch?v=D_ZcZLosnck",
+    "thumbnail": "https://i.ytimg.com/vi/D_ZcZLosnck/hqdefault.jpg",
+    "topics": [
+      "Unclassified"
+    ],
+    "patterns": [],
+    "leetcodeUrl": "",
+    "playlistMemberships": [
+      {
+        "playlistId": "PLpIkg8OmuX-KiAbBKuNidN-c66aHwBh3t",
+        "playlistName": "System Design in Funny And Entertaining Way - (Hindi)",
+        "position": 8
+      }
+    ]
+  },
+  {
+    "id": "Sn18rLefS-4",
+    "title": "Stateful & Stateless Architecture \ud83d\udc77\ud83c\udfd7",
+    "url": "https://www.youtube.com/watch?v=Sn18rLefS-4",
+    "thumbnail": "https://i.ytimg.com/vi/Sn18rLefS-4/hqdefault.jpg",
+    "topics": [
+      "Unclassified"
+    ],
+    "patterns": [],
+    "leetcodeUrl": "",
+    "playlistMemberships": [
+      {
+        "playlistId": "PLpIkg8OmuX-KiAbBKuNidN-c66aHwBh3t",
+        "playlistName": "System Design in Funny And Entertaining Way - (Hindi)",
+        "position": 9
+      }
+    ]
+  },
+  {
+    "id": "WAZHbxEKOZU",
+    "title": "Data Centers & geoDNS",
+    "url": "https://www.youtube.com/watch?v=WAZHbxEKOZU",
+    "thumbnail": "https://i.ytimg.com/vi/WAZHbxEKOZU/hqdefault.jpg",
+    "topics": [
+      "Unclassified"
+    ],
+    "patterns": [],
+    "leetcodeUrl": "",
+    "playlistMemberships": [
+      {
+        "playlistId": "PLpIkg8OmuX-KiAbBKuNidN-c66aHwBh3t",
+        "playlistName": "System Design in Funny And Entertaining Way - (Hindi)",
+        "position": 10
+      }
+    ]
+  },
+  {
+    "id": "Fa0IfmukPBU",
+    "title": "Message Queue",
+    "url": "https://www.youtube.com/watch?v=Fa0IfmukPBU",
+    "thumbnail": "https://i.ytimg.com/vi/Fa0IfmukPBU/hqdefault.jpg",
+    "topics": [
+      "Unclassified"
+    ],
+    "patterns": [],
+    "leetcodeUrl": "",
+    "playlistMemberships": [
+      {
+        "playlistId": "PLpIkg8OmuX-KiAbBKuNidN-c66aHwBh3t",
+        "playlistName": "System Design in Funny And Entertaining Way - (Hindi)",
+        "position": 11
+      }
+    ]
+  },
+  {
+    "id": "LxgV988RXX0",
+    "title": "Logging, Metric, Automation \ud83e\udd16\u2699\ufe0f",
+    "url": "https://www.youtube.com/watch?v=LxgV988RXX0",
+    "thumbnail": "https://i.ytimg.com/vi/LxgV988RXX0/hqdefault.jpg",
+    "topics": [
+      "Unclassified"
+    ],
+    "patterns": [],
+    "leetcodeUrl": "",
+    "playlistMemberships": [
+      {
+        "playlistId": "PLpIkg8OmuX-KiAbBKuNidN-c66aHwBh3t",
+        "playlistName": "System Design in Funny And Entertaining Way - (Hindi)",
+        "position": 12
+      }
+    ]
+  },
+  {
+    "id": "dIfFFUmJ2lA",
+    "title": "Database Scaling, Sharding & Justin Bieber Problem \ud83e\uddd1\u200d\ud83c\udfa4\ud83d\udcbf",
+    "url": "https://www.youtube.com/watch?v=dIfFFUmJ2lA",
+    "thumbnail": "https://i.ytimg.com/vi/dIfFFUmJ2lA/hqdefault.jpg",
+    "topics": [
+      "Unclassified"
+    ],
+    "patterns": [],
+    "leetcodeUrl": "",
+    "playlistMemberships": [
+      {
+        "playlistId": "PLpIkg8OmuX-KiAbBKuNidN-c66aHwBh3t",
+        "playlistName": "System Design in Funny And Entertaining Way - (Hindi)",
+        "position": 13
+      }
+    ]
+  },
+  {
+    "id": "3AMj_E24NK0",
+    "title": "Normalization vs Denormalization in RDBMS | Examples | Tables | SQL Query | codestorywithMIK",
+    "url": "https://www.youtube.com/watch?v=3AMj_E24NK0",
+    "thumbnail": "https://i.ytimg.com/vi/3AMj_E24NK0/hqdefault.jpg",
+    "topics": [
+      "Unclassified"
+    ],
+    "patterns": [],
+    "leetcodeUrl": "",
+    "playlistMemberships": [
+      {
+        "playlistId": "PLpIkg8OmuX-KiAbBKuNidN-c66aHwBh3t",
+        "playlistName": "System Design in Funny And Entertaining Way - (Hindi)",
+        "position": 14
+      }
+    ]
+  }
+]

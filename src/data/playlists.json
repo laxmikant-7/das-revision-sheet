@@ -1,0 +1,142 @@
+[
+  {
+    "id": "PLKlHRcGrQWjM",
+    "name": "Application of KMP | String Matching Problems | codestorywithMIK",
+    "url": "https://www.youtube.com/playlist?list=PLKlHRcGrQWjM",
+    "position": 0,
+    "videoCount": 8
+  },
+  {
+    "id": "PLGSKQmIKK2zQ",
+    "name": "Build Real AI Projects: From First Python Script to Autonomous Agents | codestorywithMIK",
+    "url": "https://www.youtube.com/playlist?list=PLGSKQmIKK2zQ",
+    "position": 1,
+    "videoCount": 19
+  },
+  {
+    "id": "PLUqOqHuQynYk",
+    "name": "AI Fundamentals Decoded in 5 Minutes | codestorywithMIK",
+    "url": "https://www.youtube.com/playlist?list=PLUqOqHuQynYk",
+    "position": 2,
+    "videoCount": 13
+  },
+  {
+    "id": "PLZ0-JzXCE8FQ",
+    "name": "Online Assessment (OA) Questions",
+    "url": "https://www.youtube.com/playlist?list=PLZ0-JzXCE8FQ",
+    "position": 3,
+    "videoCount": 33
+  },
+  {
+    "id": "PLDdmvvl73yuo",
+    "name": "Meet In The Middle : Concepts & Qns",
+    "url": "https://www.youtube.com/playlist?list=PLDdmvvl73yuo",
+    "position": 4,
+    "videoCount": 5
+  },
+  {
+    "id": "PLpIkg8OmuX-IzZj8UNhVsiWKqTdDcHnP1",
+    "name": "Binary Lifting & DP on Trees : Concepts & Qns",
+    "url": "https://www.youtube.com/playlist?list=PLpIkg8OmuX-IzZj8UNhVsiWKqTdDcHnP1",
+    "position": 5,
+    "videoCount": 5
+  },
+  {
+    "id": "PLpIkg8OmuX-KFG7Ku_R-DEN5tk1EAy-8o",
+    "name": "Top K from Sorted Structures Pattern : Concepts & Questions",
+    "url": "https://www.youtube.com/playlist?list=PLpIkg8OmuX-KFG7Ku_R-DEN5tk1EAy-8o",
+    "position": 6,
+    "videoCount": 4
+  },
+  {
+    "id": "PLpIkg8OmuX-KxhK6iSmDZeisqw3PEOEU5",
+    "name": "Small Java Dopamine Videos | codestorywithMIK",
+    "url": "https://www.youtube.com/playlist?list=PLpIkg8OmuX-KxhK6iSmDZeisqw3PEOEU5",
+    "position": 7,
+    "videoCount": 23
+  },
+  {
+    "id": "PLpIkg8OmuX-IpUPXh3z8oeKSfRkKhjaTV",
+    "name": "Monotonic Data Structures Concepts & Qns",
+    "url": "https://www.youtube.com/playlist?list=PLpIkg8OmuX-IpUPXh3z8oeKSfRkKhjaTV",
+    "position": 8,
+    "videoCount": 3
+  },
+  {
+    "id": "PLpIkg8OmuX-K5hjBkyiGWy_2Gg34Kig5a",
+    "name": "WeekendWithMIK",
+    "url": "https://www.youtube.com/playlist?list=PLpIkg8OmuX-K5hjBkyiGWy_2Gg34Kig5a",
+    "position": 9,
+    "videoCount": 1
+  },
+  {
+    "id": "PLpIkg8OmuX-IRM2FZeMQjunc_lLAP-vQV",
+    "name": "Queue Popular Interview Problems",
+    "url": "https://www.youtube.com/playlist?list=PLpIkg8OmuX-IRM2FZeMQjunc_lLAP-vQV",
+    "position": 10,
+    "videoCount": 2
+  },
+  {
+    "id": "PLpIkg8OmuX-LPqlrB7CTdjKVqnrRF9bDN",
+    "name": "String Algorithms",
+    "url": "https://www.youtube.com/playlist?list=PLpIkg8OmuX-LPqlrB7CTdjKVqnrRF9bDN",
+    "position": 11,
+    "videoCount": 2
+  },
+  {
+    "id": "PLpIkg8OmuX-JAq3fcOSSvaZPlVN4UOohX",
+    "name": "DSA Sheets Unlocked",
+    "url": "https://www.youtube.com/playlist?list=PLpIkg8OmuX-JAq3fcOSSvaZPlVN4UOohX",
+    "position": 12,
+    "videoCount": 1
+  },
+  {
+    "id": "PLpIkg8OmuX-JVhpVCB7LQMqBc6jSc6NYR",
+    "name": "Guidance | Q&A",
+    "url": "https://www.youtube.com/playlist?list=PLpIkg8OmuX-JVhpVCB7LQMqBc6jSc6NYR",
+    "position": 13,
+    "videoCount": 11
+  },
+  {
+    "id": "PLpIkg8OmuX-IFaf44hRCkK4eKr5yUQHxL",
+    "name": "N-Ary Tree (Popular Interview Problems)",
+    "url": "https://www.youtube.com/playlist?list=PLpIkg8OmuX-IFaf44hRCkK4eKr5yUQHxL",
+    "position": 14,
+    "videoCount": 3
+  },
+  {
+    "id": "PLpIkg8OmuX-Js_8KIvsQskF7-RvCGg4nr",
+    "name": "Maths : Popular Interview Problems",
+    "url": "https://www.youtube.com/playlist?list=PLpIkg8OmuX-Js_8KIvsQskF7-RvCGg4nr",
+    "position": 15,
+    "videoCount": 54
+  },
+  {
+    "id": "PLpIkg8OmuX-I_49pdy1XFY6OcATnxUrrO",
+    "name": "Graphs : Popular Interview Problems",
+    "url": "https://www.youtube.com/playlist?list=PLpIkg8OmuX-I_49pdy1XFY6OcATnxUrrO",
+    "position": 16,
+    "videoCount": 97
+  },
+  {
+    "id": "PLpIkg8OmuX-IL10lD6_K7SfGoBqXTDyYI",
+    "name": "SORTING : Popular Interview Problems",
+    "url": "https://www.youtube.com/playlist?list=PLpIkg8OmuX-IL10lD6_K7SfGoBqXTDyYI",
+    "position": 17,
+    "videoCount": 13
+  },
+  {
+    "id": "PLpIkg8OmuX-J2Ivo9YdY7bRDstPPTVGvN",
+    "name": "Sliding Window : Popular Interview Problems",
+    "url": "https://www.youtube.com/playlist?list=PLpIkg8OmuX-J2Ivo9YdY7bRDstPPTVGvN",
+    "position": 18,
+    "videoCount": 53
+  },
+  {
+    "id": "PLpIkg8OmuX-KiAbBKuNidN-c66aHwBh3t",
+    "name": "System Design in Funny And Entertaining Way - (Hindi)",
+    "url": "https://www.youtube.com/playlist?list=PLpIkg8OmuX-KiAbBKuNidN-c66aHwBh3t",
+    "position": 19,
+    "videoCount": 15
+  }
+]

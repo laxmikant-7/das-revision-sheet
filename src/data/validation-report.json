@@ -1,0 +1,12 @@
+{
+  "valid": true,
+  "videos": 1088,
+  "playlists": 20,
+  "issues": [],
+  "checks": [
+    "YouTube URL format",
+    "LeetCode URL format",
+    "membership retained",
+    "duplicates keyed by video ID"
+  ]
+}

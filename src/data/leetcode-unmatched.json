@@ -1,0 +1,2153 @@
+[
+  {
+    "videoId": "qases-9gOpk",
+    "title": "Knuth-Morris-Pratt KMP String Matching Algorithm | Search Pattern | @codestorywithMIK",
+    "topics": [
+      "Strings"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "7Sm0o5lMmfY",
+    "title": "Find Beautiful Indices in the Given Array | Part I | Part II | Same Code | KMP | Weekly Contest 380",
+    "topics": [
+      "Arrays and Hashing",
+      "Strings"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "7Uj4lP-WKDw",
+    "title": "Sum of Sortable Integers | Simplest Intuition | Thought Process | Leetcode 3886 | codestorywithMIK",
+    "topics": [
+      "Sorting and Intervals",
+      "Strings"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "f0HBW-47wwU",
+    "title": "Your Roadmap to Master Advanced AI | What's Coming in This Playlist? | Advanced AI Playlist | MIK",
+    "topics": [
+      "Unclassified"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "8xQOyAxSqg8",
+    "title": "Complete Setup for AI Development | VS Code, Python, Ollama | Local LLM | Advanced AI Playlist | MIK",
+    "topics": [
+      "Unclassified"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "gj3u7OxE0o0",
+    "title": "Build Your First AI Assistant in Python | OpenAI API Style | Deep Dive | Advanced AI Playlist | MIK",
+    "topics": [
+      "Unclassified"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "8EnFDW3LmvY",
+    "title": "Make Your AI Assistant Chat Continuously | Conversation Loop | Advanced AI Playlist | MIK",
+    "topics": [
+      "Unclassified"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "uMyhG6usK2o",
+    "title": "Give Your AI Assistant Memory | Conversation History | Context Window | Advanced AI Playlist | MIK",
+    "topics": [
+      "Unclassified"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "JAn2cd6e-Jo",
+    "title": "Give Your AI Assistant a Personality | System Prompt | Prompt Engineering | Advanced AI Playlist",
+    "topics": [
+      "Unclassified"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "yqy-nwsFG9M",
+    "title": "Make Your AI Assistant Use Tools | Tool Calling | Function Calling Explained | Advanced AI Playlist",
+    "topics": [
+      "Unclassified"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "XIu9qPeL6Ak",
+    "title": "Tool Calling With Parameters | Add a Weather API Tool to Your AI Assistant | Advanced AI Playlist",
+    "topics": [
+      "Unclassified"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "22C9W0-9TC8",
+    "title": "How AI Agents Use Multiple Tools | Chained Tool Calling Explained | Advanced AI Playlist | MIK",
+    "topics": [
+      "Unclassified"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "8JuYTUpG-5g",
+    "title": "Make your AI Agent Look Cool | Refactoring | Debug Logging | Bug Fixes | Advanced AI Playlist | MIK",
+    "topics": [
+      "Unclassified"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "otDELFAfSCM",
+    "title": "Make Your AI Respond Word by Word Like ChatGPT | LLM Streaming in Python | Advanced AI Playlist",
+    "topics": [
+      "Unclassified"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "V17i8aU7vL4",
+    "title": "Add Streaming to Your AI Agent |  Ctrl+C Handling Like Claude | Advanced AI Playlist | MIK",
+    "topics": [
+      "Unclassified"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "tBDI4RTmruY",
+    "title": "Give Your AI Agent Knowledge Base | RAG Part 1: Embedding | Cosine Similarity | Advanced AI Playlist",
+    "topics": [
+      "Unclassified"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "s1KC4CKx8Ww",
+    "title": "Make Your AI Agent Search Documents | RAG Part 2: Embedding & Searching | Advanced AI Playlist | MIK",
+    "topics": [
+      "Unclassified"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "FNZvyn1Sh_4",
+    "title": "Chunking Documents for RAG | RAG Part 3: Create Chunks | Save Vector Store | Advanced AI Playlist",
+    "topics": [
+      "Unclassified"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "6uMX4xr-D2Y",
+    "title": "Add RAG to Your AI Agent | RAG Part 4: Knowledge Base Tool & Live Demo | Advanced AI Playlist",
+    "topics": [
+      "Unclassified"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "_Bn4myaBo6A",
+    "title": "Using Vector DB in AI Agent  | RAG Part 5: ChromaDB | Advanced AI Playlist | @codestorywithMIK",
+    "topics": [
+      "Unclassified"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "Agb-ZOLDdUo",
+    "title": "Persistent Chat Memory for Your AI Agent | Save and Resume AI Agent Chats | Advanced AI Playlist",
+    "topics": [
+      "Unclassified"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "SbWIboNkjbY",
+    "title": "What is MCP ? | Why AI Agents Need It | How It Works | Simplified | Advanced AI Playlist | MIK",
+    "topics": [
+      "Unclassified"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "fMHGSx8B9gs",
+    "title": "ChatGPT isn't Magic: The Simplest LLM Explanation Ever | AI Fundamentals Decoded | codestorywithMIK",
+    "topics": [
+      "Unclassified"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "NnUZLEVSaLk",
+    "title": "AI Can't Read Words | What Tokens Actually Are | AI Fundamentals Decoded | codestorywithMIK",
+    "topics": [
+      "Unclassified"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "pnCGqI7Cfcs",
+    "title": "How AI Actually Understands Meaning | What Are Embeddings? | AI Fundamentals Decoded | MIK",
+    "topics": [
+      "Unclassified"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "RRCBHAIPXSk",
+    "title": "Where Does AI Store Its Memories? | What is a Vector Database? | AI Fundamentals Decoded | MIK",
+    "topics": [
+      "Unclassified"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "3ViPZOMSBsI",
+    "title": "How to Give ChatGPT Your Private Data | What is RAG? | AI Fundamentals Decoded | codestorywithMIK",
+    "topics": [
+      "Unclassified"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "nZ7BX18UqQQ",
+    "title": "What\u2019s Actually Inside an LLM? | The Transformer Explained | AI Fundamentals Decoded | MIK",
+    "topics": [
+      "Unclassified"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "RObFfdAPFR8",
+    "title": "How Transformers Actually Think: Query, Key & Value (Q, K, V) | AI Fundamentals Decoded | MIK",
+    "topics": [
+      "Unclassified"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "r_zb6O05_2Q",
+    "title": "Why Self-Attention is Slow | AI Fundamentals Decoded | codestorywithMIK",
+    "topics": [
+      "Unclassified"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "puBoCy_RfbY",
+    "title": "Why Can't AI Remember Everything? The Truth About Context Windows | AI Fundamentals Decoded | MIK",
+    "topics": [
+      "Unclassified"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "dMoeiDMSWN8",
+    "title": "What are Parameters | The Real Meaning Behind Model Sizes | AI Fundamentals Decoded | MIK",
+    "topics": [
+      "Unclassified"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "ekTZNRYB5ZQ",
+    "title": "How AI Specializes: Pre-training vs Fine-tuning | AI Fundamentals Decoded | codestorywithMIK",
+    "topics": [
+      "Unclassified"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "ASDw6qiG6IQ",
+    "title": "Why AI Sometimes Makes Things Up | Inference, Temperature & Hallucinations | AI Fundamentals Decoded",
+    "topics": [
+      "Unclassified"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "H6hH8Bx3K0I",
+    "title": "What are LangChain & LangGraph? | Why Real AI Apps Need Them | AI Fundamentals Decoded | MIK",
+    "topics": [
+      "Graphs"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "n70tTJWKiiw",
+    "title": "Minimum Operations to Sort a Permutation | Deep Dive | Clear Intuition | Proof | Leetcode 3942 | MIK",
+    "topics": [
+      "Sorting and Intervals",
+      "Recursion and Backtracking"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "NCr27WYjCH4",
+    "title": "Introduction | Meet In The Middle (MITM) | Concepts & Questions - 1 | codestorywithMIK",
+    "topics": [
+      "Unclassified"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "YWKib1hflGg",
+    "title": "CSES 1628 - Meet In The Middle | MITM | Concepts & Questions - 2 | codestorywithMIK",
+    "topics": [
+      "Unclassified"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "WTtuOj6FXE8",
+    "title": "Introduction | Binary Lifting | DP On Trees | Concepts & Questions - 1 | codestorywithMIK",
+    "topics": [
+      "Trees and Binary Trees",
+      "Dynamic Programming"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "k5tS37rLCBs",
+    "title": "Lowest Common Ancestor | Reusable Template | Binary Lifting | Concepts & Questions - 3 | MIK",
+    "topics": [
+      "Trees and Binary Trees",
+      "Dynamic Programming"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "TZwPVMyG8-M",
+    "title": "Introduction | Top K from Sorted Structures Pattern | Concepts & Questions - 1 | codestorywithMIK",
+    "topics": [
+      "Sorting and Intervals"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "5lqfRcmhZJs",
+    "title": "Exercise Problem | Top K from Sorted Structures Pattern | Concepts & Questions - 2 | MIK",
+    "topics": [
+      "Sorting and Intervals"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "7L-0oxtqEGw",
+    "title": "Maximum Total Subarray Value II | Leetcode 3691 | Top K from Sorted Structures Pattern | Concepts 4",
+    "topics": [
+      "Arrays and Hashing",
+      "Sorting and Intervals"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "PsD0KM_UsRk",
+    "title": "Can You Answer This Java Interview Question ? == vs equals() | Small Java Dopamine - 1 | MIK",
+    "topics": [
+      "Unclassified"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "VNWPPZpTDoE",
+    "title": "Can You Answer This Java Interview Question ? finally Block Trap | Small Java Dopamine - 2 | MIK",
+    "topics": [
+      "Unclassified"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "WqDlmhxFNoE",
+    "title": "Can You Answer This Java Interview Question ? String Immutability | Small Java Dopamine - 3 | MIK",
+    "topics": [
+      "Strings"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "LEubUDZv4jg",
+    "title": "Can You Answer This Java Interview Question ? Method Overloading vs Null | Small Java Dopamine \u2013 4",
+    "topics": [
+      "Unclassified"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "sWZTUroglNk",
+    "title": "Can You Answer This Java Interview Question ? Static Block Trap | Small Java Dopamine \u2013 5 | MIK",
+    "topics": [
+      "Unclassified"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "mfiSDTl92Pc",
+    "title": "Can You Answer This Java Interview Question ? ArrayList remove() Trap | Small Java Dopamine\u2013 6 | MIK",
+    "topics": [
+      "Arrays and Hashing"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "4ZnbE6oDd50",
+    "title": "Can You Answer This Java Interview Question ? Labeled vs Unlabeled | Small Java Dopamine \u2013 7 | MIK",
+    "topics": [
+      "Unclassified"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "7K829f19d0w",
+    "title": "Can You Answer This Java Interview Question ? Catch Block Order Trap | Small Java Dopamine \u2013 8 | MIK",
+    "topics": [
+      "Unclassified"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "n6YAj58dybQ",
+    "title": "Can You Answer This Java Interview Question? ArrayList Size Trap | Small Java Dopamine \u2013 9 | MIK",
+    "topics": [
+      "Arrays and Hashing"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "kuilpw0gppg",
+    "title": "Can You Answer This Java Interview Question? Interface Variable Trap |Small Java Dopamine \u2013 10 | MIK",
+    "topics": [
+      "Unclassified"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "FDZoD9ahoYE",
+    "title": "Can You Answer This Java Interview Question? Functional Interface Trap | Small Java Dopamine \u2013 11",
+    "topics": [
+      "Unclassified"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "csLay5ATaLw",
+    "title": "Can You Answer This Java Interview Question? Default Method Trap | Small Java Dopamine \u2013 12 | MIK",
+    "topics": [
+      "Unclassified"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "4RRAsHbv1mQ",
+    "title": "Can You Answer This Java Interview Question? Static Block vs Constructor | Small Java Dopamine \u2013 13",
+    "topics": [
+      "Unclassified"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "QGDJS6W19tY",
+    "title": "Can You Answer This Java Interview Question? Constructor Order Trap | Small Java Dopamine \u2013 14 | MIK",
+    "topics": [
+      "Unclassified"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "KVaHg8yY-ms",
+    "title": "Can You Answer This Java Interview Question? Why super() Must Be First | Small Java Dopamine \u2013 15",
+    "topics": [
+      "Unclassified"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "pT33L7oYBEk",
+    "title": "Can You Answer This Java Interview Question? Parent = Child Trap | Small Java Dopamine \u2013 16 | MIK",
+    "topics": [
+      "Unclassified"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "OJqtadq1h8o",
+    "title": "Can You Answer This Java Interview Question? Where is super() ? | Small Java Dopamine \u2013 17 | MIK",
+    "topics": [
+      "Unclassified"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "9A02E-VkinI",
+    "title": "Can You Answer This Java Interview Question? Stream filter() Trap | Small Java Dopamine \u2013 18 | MIK",
+    "topics": [
+      "Unclassified"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "-F3GVjLryTE",
+    "title": "Can You Answer This Java Interview Question ? Stream Reuse Trap | Small Java Dopamine \u2013 19 | MIK",
+    "topics": [
+      "Unclassified"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "rl1TQduakTY",
+    "title": "Can You Answer This Java Interview Question ? findFirst() Stream Trap | Small Java Dopamine \u2013 20",
+    "topics": [
+      "Unclassified"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "HUFAHP46MYU",
+    "title": "Can You Answer This Java Interview Question ? collect() vs toList() Trap | Small Java Dopamine \u2013 21",
+    "topics": [
+      "Unclassified"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "r0JxNy8HLxA",
+    "title": "Can You Answer This Java Interview Question? String Objects Count Trap | Small Java Dopamine \u2013 22",
+    "topics": [
+      "Strings"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "dKppn2XPU0w",
+    "title": "Can You Answer This Java Interview Question? Optional String Trap | Small Java Dopamine \u2013 23 | MIK",
+    "topics": [
+      "Strings"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "yRyumGu_owg",
+    "title": "Introduction to Monotonic Data Structures | Roadmap | Applications | codestorywithMIK",
+    "topics": [
+      "Unclassified"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "BX38sNbRaMs",
+    "title": "What are Monotonic Data Structures | Monotonic Stack | Template | codestorywithMIK",
+    "topics": [
+      "Stack and Monotonic Stack"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "cnOtN6T_zMY",
+    "title": "Monotonic Queue | Template | Detailed Dry Runs | Related Problems | codestorywithMIK",
+    "topics": [
+      "Unclassified"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "Gj0ze7euTTs",
+    "title": "The Imperial Delhi | Weekend Getaway | Luxury Stay | 5 Star hotel | WeekendWithMik",
+    "topics": [
+      "Unclassified"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "2fA9-uhVliY",
+    "title": "Reverse First K elements of Queue | Simple | Intuitive | Amazon | GfG POTD",
+    "topics": [
+      "Unclassified"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "Nf5aA_cxCSI",
+    "title": "DSA Sheet-1 Announcement | More To Come Soon | Stay Tuned",
+    "topics": [
+      "Unclassified"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "2Jshfog1ETg",
+    "title": "Guidance | Q& A | Part-1 | Getting Started with DSA ? | Road Map",
+    "topics": [
+      "Unclassified"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "61MtrIE7NP4",
+    "title": "How codestorywithMIK was started | Motivation | Rejections | 50K Special",
+    "topics": [
+      "Unclassified"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "gkFxMoTJMzc",
+    "title": "2025 Placement Roadmap | How I Would Have Prepared | Year 2025 Special | Happy New Year",
+    "topics": [
+      "Unclassified"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "N8XRCIFtROs",
+    "title": "Why I Will NEVER Promote Paid DSA Courses! \ud83d\udeab The Truth You Need to Know | codestorywithMIK",
+    "topics": [
+      "Unclassified"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "_Y31ipIHqpo",
+    "title": "Struggling With Logic in Coding ? Watch This Before Your Next LeetCode Question | codestorywithMIK",
+    "topics": [
+      "Unclassified"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "hhcIsxONSnE",
+    "title": "Unboxing My YouTube Silver Play Button | 100K Special Video | My Message To The Community | MIK",
+    "topics": [
+      "Unclassified"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "d-09T3jnbyA",
+    "title": "DSA Memory Hack | Train Your Brain for Deep Focus | codestorywithMIK",
+    "topics": [
+      "Unclassified"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "yGLTVg9U8BA",
+    "title": "Is DSA really useless in corporate life | Are we missing real reason it matters | codestorywithMIK",
+    "topics": [
+      "Unclassified"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "wf55aVoPgXc",
+    "title": "From Coder to Engineer: The Ultimate Roadmap & Mindset Shift | New Year 2026 | codestorywithMIK",
+    "topics": [
+      "Unclassified"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "9UOeG-1t2WM",
+    "title": "7 Japanese Discipline Rules That Rewire Your Brain | Science Backed | codestorywithMIK",
+    "topics": [
+      "Unclassified"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "Ip5pGCHCIHk",
+    "title": "How to FORCE Your Brain to Do Hard Things | Some Powerful Tips | codestorywithMIK",
+    "topics": [
+      "Unclassified"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "tzABQFpl6Mk",
+    "title": "Construct Quad Tree (Leetcode - 427) - (Google) : Explanation \u2795 Live Coding",
+    "topics": [
+      "Trees and Binary Trees"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "et3dtYzVGQQ",
+    "title": "Erect the Fence -(GOOGLE) : Explanation \u2795 Live Coding",
+    "topics": [
+      "Unclassified"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "AzER0wuL0QY",
+    "title": "Max Points on a Line -(Google, Apple, LinkedIn, Amazon) : Explanation \u2795 Live Coding",
+    "topics": [
+      "Unclassified"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "-ZKUZU7s5Kw",
+    "title": "Techfest and the Queue | Simplest Explanation | GFG POTD",
+    "topics": [
+      "Unclassified"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "rPbjKtn3vOg",
+    "title": "Total Waviness of Numbers in Range I | Simple | Leetcode 3751 | codestorywithMIK",
+    "topics": [
+      "Unclassified"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "Ee_0S2bzJeI",
+    "title": "Construct Uniform Parity Array I & II | Clear Intuition | Leetcode 3875 & 3876 | codestorywithMIK",
+    "topics": [
+      "Arrays and Hashing"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "lgYlM6MLUyU",
+    "title": "Count Commas in Range II | Two Approaches | Leetcode 3871 | codestorywithMIK",
+    "topics": [
+      "Unclassified"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "H3kSFSv-t30",
+    "title": "Minimum Genetic Mutation -(Asked by Twitter) : Explanation \u2795 Live Coding",
+    "topics": [
+      "Graphs"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "Q4bqto_yG6I",
+    "title": "Nearest Exit from Entrance in Maze -(Samsung) : Explanation \u2795 Live Coding",
+    "topics": [
+      "Graphs"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "qDHd9n_XGQ8",
+    "title": "Keys and Rooms - (GOOGLE) : Explanation \u2795 Live Coding \ud83d\udc69\ud83c\udffb\u200d\ud83d\udcbb\ud83e\uddd1\ud83c\udffb\u200d\ud83d\udcbb\ud83e\udd2f\ud83d\ude31",
+    "topics": [
+      "Graphs"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "yYBKsu27f2s",
+    "title": "Possible Bipartition - (Microsoft, Flipkart, Samsung) : Explanation \u2795 Live Coding \ud83e\uddd1\ud83c\udffb\u200d\ud83d\udcbb\ud83d\udc69\ud83c\udffb\u200d\ud83d\udcbb",
+    "topics": [
+      "Graphs"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "9qWMS8GLvdI",
+    "title": "All Paths From Source to Target - (Amazon, Microsoft) : Explanation \u2795 Live Coding",
+    "topics": [
+      "Graphs"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "qSBvKlUq0xo",
+    "title": "Minimum Time to Collect All Apples in a Tree - (Microsoft) : Explanation \u2795 Live Coding",
+    "topics": [
+      "Trees and Binary Trees",
+      "Graphs"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "yZ6IM8Q-0Ac",
+    "title": "Number of Nodes in the Sub-Tree With the Same Label : (Better Approach) | Explanation \u2795 Live Coding",
+    "topics": [
+      "Trees and Binary Trees",
+      "Graphs"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "EA8dP63iVPk",
+    "title": "Longest Path With Different Adjacent Characters : (Microsoft) | Explanation \u2795 Live Coding",
+    "topics": [
+      "Graphs"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "3jFf14bG2JU",
+    "title": "Minimum Cost Path with Edge Reversals | Easiest Explanation | Leetcode 3650 | codestorywithMIK",
+    "topics": [
+      "Graphs"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "cH6VFgRaRW0",
+    "title": "Minimum Operations to Equalize Binary String | Brute Force | Optimal | Intuition | Leetcode 3666",
+    "topics": [
+      "Strings",
+      "Graphs"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "kcXW-qwpCb4",
+    "title": "Shortest Path With At Most K Consecutive Identical Characters | Simple Intuition | Leetcode 3970",
+    "topics": [
+      "Graphs"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "zW-8-6A2gxM",
+    "title": "Top K Frequent Words -(Amazon, Bloomberg, Uber, Microsoft, Adobe...): Explanation \u2795 Live Coding",
+    "topics": [
+      "Sorting and Intervals"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "mrUBUWb23hk",
+    "title": "Count Occurrences of Anagrams | Made Super Easy | Amazon | Microsoft | Flipkart | codestorywithMIK",
+    "topics": [
+      "Sliding Window"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "XxeOHMwBQZU",
+    "title": "Find All Anagrams in a String-(Amazon, Microsoft, Flipkart):Explanation \u2795 Live Coding \ud83e\uddd1\ud83c\udffb\u200d\ud83d\udcbb\ud83d\udc69\ud83c\udffb\u200d\ud83d\udcbb",
+    "topics": [
+      "Sliding Window",
+      "Strings"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "-uc7OCrjp8g",
+    "title": "First negative integer in every window of size k-(Amazon,MentorGraphics):Explanation\u2795 Live Coding",
+    "topics": [
+      "Sliding Window",
+      "Graphs"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "AyiGBwFlMb8",
+    "title": "Contains Duplicate II (Sliding Window) -(Airbnb, Palantir Technologies): Explanation \u2795 Live Coding",
+    "topics": [
+      "Sliding Window"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "fZl7ymC0uaU",
+    "title": "Best Time to Buy and Sell Stock using Strategy | Simply Detailed | Dry Run | Leetcode 3652 | MIK",
+    "topics": [
+      "Sliding Window"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "ftwfCDc3IpE",
+    "title": "Introduction - Why & what ?",
+    "topics": [
+      "Unclassified"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "j0oGDURDzsk",
+    "title": "Single Server Setup",
+    "topics": [
+      "Unclassified"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "FMDUgOAOk14",
+    "title": "Database & Multiple Servers",
+    "topics": [
+      "Unclassified"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "QoHEAFGK-7Y",
+    "title": "Which Database to use ?",
+    "topics": [
+      "Unclassified"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "U5wenrkP-Zo",
+    "title": "Vertical Scaling vs Horizontal Scaling",
+    "topics": [
+      "Unclassified"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "7WmDS4om_AE",
+    "title": "Load Balancer \u2696\ufe0f",
+    "topics": [
+      "Unclassified"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "VHqEnFS4qpw",
+    "title": "Database Replication \ud83d\udcbf\ud83d\udcbf\ud83d\udcda\ud83d\udcd6\ud83d\udcd2",
+    "topics": [
+      "Unclassified"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "Q4INr5u6r58",
+    "title": "Caching",
+    "topics": [
+      "Unclassified"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "D_ZcZLosnck",
+    "title": "CDN (Content Delivery Network) \ud83d\ude9a\ud83d\udce6",
+    "topics": [
+      "Unclassified"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "Sn18rLefS-4",
+    "title": "Stateful & Stateless Architecture \ud83d\udc77\ud83c\udfd7",
+    "topics": [
+      "Unclassified"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "WAZHbxEKOZU",
+    "title": "Data Centers & geoDNS",
+    "topics": [
+      "Unclassified"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "Fa0IfmukPBU",
+    "title": "Message Queue",
+    "topics": [
+      "Unclassified"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "LxgV988RXX0",
+    "title": "Logging, Metric, Automation \ud83e\udd16\u2699\ufe0f",
+    "topics": [
+      "Unclassified"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "dIfFFUmJ2lA",
+    "title": "Database Scaling, Sharding & Justin Bieber Problem \ud83e\uddd1\u200d\ud83c\udfa4\ud83d\udcbf",
+    "topics": [
+      "Unclassified"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "3AMj_E24NK0",
+    "title": "Normalization vs Denormalization in RDBMS | Examples | Tables | SQL Query | codestorywithMIK",
+    "topics": [
+      "Unclassified"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "TeuppWyT2AQ",
+    "title": "Smallest Unique Subarray | Learn Something Important | Detailed | Leetcode 3934 | codestorywithMIK",
+    "topics": [
+      "Arrays and Hashing"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "_qmdK9MDUOQ",
+    "title": "Palindromic Path Queries in a Tree | Reused Multiple Concepts | Deep Dive | Leetcode 3841 | MIK",
+    "topics": [
+      "Trees and Binary Trees"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "JznAgCmAATo",
+    "title": "Minimum XOR Path in a Grid | Simple And Clear Intuition | Thought Process | Leetcode 3882 | MIK",
+    "topics": [
+      "Matrix Problems"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "t9qkP1cDzC4",
+    "title": "Maximum K to Sort a Permutation | Brute Force | Optimal | Clear Intuition | Leetcode 3644 | MIK",
+    "topics": [
+      "Sorting and Intervals",
+      "Recursion and Backtracking"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "erOqoWuiErg",
+    "title": "Minimum Operations to Sort a String | Brute Force | Optimal | Leetcode 3863 | codestorywithMIK",
+    "topics": [
+      "Sorting and Intervals",
+      "Strings"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "nqQ2FOLC_rk",
+    "title": "Partitions with Given Difference leetcode | Knapsack Series | DP Concepts & Qns-44 | MIK",
+    "topics": [
+      "Dynamic Programming"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "iRjcsb6Ccms",
+    "title": "Lexicographically Smallest Palindromic Permutation Greater Than Target | Made Easy | Leetcode 3734",
+    "topics": [
+      "Recursion and Backtracking",
+      "Graphs"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "Twj2DyUrDH4",
+    "title": "Lexicographically Smallest Permutation Greater Than Target | Simplified and Detailed | Leetcode 3720",
+    "topics": [
+      "Recursion and Backtracking",
+      "Graphs"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "9mN6Te6Tuj0",
+    "title": "Count Subsets with Sum | Knapsack Series | DP Concepts & Qns-43 | codestorywithMIK",
+    "topics": [
+      "Recursion and Backtracking",
+      "Dynamic Programming"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "t0kb8GtOsWs",
+    "title": "Longest Subsequence With Non-Zero Bitwise XOR | Leetcode 3702 | Simple Observation | MIK",
+    "topics": [
+      "Bit Manipulation"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "U83oTSsjNqY",
+    "title": "0-1 BFS | What | Why | How | Detailed | Graph Concepts & Qns - 49 | codestorywithMIK",
+    "topics": [
+      "Graphs"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "d8gBjEG6Ouc",
+    "title": "Count Subarrays With Majority Element I and II | 5 Approaches | Leetcode 3737 and 3739 | MIK",
+    "topics": [
+      "Arrays and Hashing"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "e08vqe1VIF4",
+    "title": "Number of ZigZag Arrays I | Brute Force | Better | Optimal | Leetcode 3699 | codestorywithMIK",
+    "topics": [
+      "Arrays and Hashing"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "V9162iPEJFc",
+    "title": "Maximum Total Subarray Value I | Simple Observation | Leetcode 3689 | codestorywithMIK",
+    "topics": [
+      "Arrays and Hashing"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "S8ETOX9njRQ",
+    "title": "Maximum Path Score in a Grid | Detailed | Simplified | Leetcode 3742 | codestorywithMIK",
+    "topics": [
+      "Matrix Problems"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "O3rF3W23PNg",
+    "title": "XOR After Range Multiplication Queries II | Leetcode 3655 | Difference Array & Questions - 9 | MIK",
+    "topics": [
+      "Arrays and Hashing"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "sG5Lm8vi-2Q",
+    "title": "Difference Array Technique with Jumps | Detailed | Concepts & Questions - 8 | codestorywithMIK",
+    "topics": [
+      "Arrays and Hashing"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "Ni9RwDZdzrU",
+    "title": "Subset Sum Problem | Multiple Approaches | Knapsack Series | DP Concepts & Qns-41 | codestorywithMIK",
+    "topics": [
+      "Recursion and Backtracking",
+      "Dynamic Programming"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "ztTME5yhYCw",
+    "title": "0/1 Knapsack | Space Optimized Bottom Up | Knapsack Series | DP Concepts & Qns-40 | codestorywithMIK",
+    "topics": [
+      "Dynamic Programming"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "0OKMEALVx6w",
+    "title": "Flip Square Submatrix Vertically | Clean Simple Code | Leetcode 3643 | codestorywithMIK",
+    "topics": [
+      "Matrix Problems"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "XCLN0RgwH0E",
+    "title": "0/1 Knapsack | Bottom Up | Easiest Way | Knapsack Series | DP Concepts & Qns-39 | codestorywithMIK",
+    "topics": [
+      "Dynamic Programming"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "97ogFz0NkAo",
+    "title": "0/1 Knapsack | Recursion | Two Ways To Code | Knapsack Series | DP Concepts & Qns-38 |  MIK",
+    "topics": [
+      "Recursion and Backtracking",
+      "Dynamic Programming"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "eBhYqD4G4rw",
+    "title": "Longest Balanced Substring II | Detailed | Dry Run | Thought Process | Leetcode 3714 | MIK",
+    "topics": [
+      "Strings",
+      "Binary Search Trees"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "QxS30NMAjhE",
+    "title": "Longest Balanced Subarray II | Leetcode 3721 | Min-Max Query | Segment Tree Concept | Video 15 | MIK",
+    "topics": [
+      "Arrays and Hashing",
+      "Trees and Binary Trees"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "sQ2qWFzRAi8",
+    "title": "Range Update | Min-Max Query | Lazy Propagation | Segment Tree Concepts & Qns | Video 14 | MIK",
+    "topics": [
+      "Trees and Binary Trees"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "fZBdZ5TDKOw",
+    "title": "Longest Balanced Subarray I | Simple Explanation | Leetcode 3719 | codestorywithMIK",
+    "topics": [
+      "Arrays and Hashing"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "tEUJZkSgxuA",
+    "title": "Longest Balanced Substring I | Easy Explanation | Leetcode 3713 | codestorywithMIK",
+    "topics": [
+      "Strings",
+      "Binary Search Trees"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "9X0-4zSfd80",
+    "title": "Line Sweep Vs Difference Array | Line Sweep Technique | Concepts & Questions - 2 | codestorywithMIK",
+    "topics": [
+      "Arrays and Hashing"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "UVLzXybNNYg",
+    "title": "Minimum Moves to Balance Circular Array | Clean Intuition | Contest Problem 3 | Leetcode 3776 | MIK",
+    "topics": [
+      "Arrays and Hashing"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "TGzyArbMu7w",
+    "title": "Fractional Knapsack | Knapsack Series | Video 2 | DP Concepts & Qns-37 | codestorywithMIK",
+    "topics": [
+      "Dynamic Programming"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "_lHjhqJNoIQ",
+    "title": "Introduction | Knapsack Series | Introduction | Video 1 | DP Concepts & Qns-36 | codestorywithMIK",
+    "topics": [
+      "Dynamic Programming"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "gX8KaRlkoN0",
+    "title": "Matrix Exponentiation | n Degree Linear Recurrence | Super Detailed | codestorywithMIK",
+    "topics": [
+      "Matrix Problems"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "M7Lp0Uz-2xE",
+    "title": "Multi-Source BFS | What | Why | How | Detailed | Graph Concepts & Qns - 46 | codestorywithMIK",
+    "topics": [
+      "Graphs"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "ZHNVmtm08WY",
+    "title": "Introduction | What | How | Difference Array Technique: Concepts & Questions - 1 | codestorywithMIK",
+    "topics": [
+      "Arrays and Hashing"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "SpBjlU3ETL0",
+    "title": "Range Maximum Index Query | Part 2 | Segment Tree Concepts & Qns | Video 10 | codestorywithMIK",
+    "topics": [
+      "Trees and Binary Trees"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "na3LE8CBYLo",
+    "title": "Diameter Of Undirected Graph | Tree Diameter | Leetcode 1245 | Graph Concepts & Qns - 44 | MIK",
+    "topics": [
+      "Trees and Binary Trees",
+      "Graphs"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "5n2zzL8EqNY",
+    "title": "Range Maximum Index Query | Part 1 | Segment Tree Concepts & Qns | Video 9 | codestorywithMIK",
+    "topics": [
+      "Trees and Binary Trees"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "-B8hWstTp20",
+    "title": "Introduction | DP On Grids | Part 2 | DP Concepts & Qns-30 | codestorywithMIK",
+    "topics": [
+      "Dynamic Programming",
+      "Matrix Problems"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "5LbcUNIy2mw",
+    "title": "Introduction | DP On Grids | Part 1 | DP Concepts & Qns-29 | codestorywithMIK",
+    "topics": [
+      "Dynamic Programming",
+      "Matrix Problems"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "mw1mGKKR3QQ",
+    "title": "Euler Path | Euler Circuit | PART-3 | Graph Concepts & Qns - 42 | Explanation + Code",
+    "topics": [
+      "Graphs"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "FB_LjtTQwlw",
+    "title": "Range Update Query | Lazy Propagation | Segment Tree Concepts & Qns | Video 7 | codestorywithMIK",
+    "topics": [
+      "Trees and Binary Trees"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "qU4DAnv3o7g",
+    "title": "Range Minimum Query | Segment Tree Concepts & Qns | Video 6 | codestorywithMIK",
+    "topics": [
+      "Trees and Binary Trees"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "VJ67kQHYbv8",
+    "title": "Query Sum II | Segment Tree Concepts & Qns | Video 5 | codestorywithMIK",
+    "topics": [
+      "Trees and Binary Trees"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "3Iq5x56g_dM",
+    "title": "Segment Tree | Why size is 4*n | With Proof | Video 4",
+    "topics": [
+      "Trees and Binary Trees"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "8TEGjTfnRt8",
+    "title": "Segment Tree | Range Sum Query | Story To Code | Video 3",
+    "topics": [
+      "Trees and Binary Trees"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "aHOKsAg2EWE",
+    "title": "Segment Tree | Update Query | Story To Code | Video 2",
+    "topics": [
+      "Trees and Binary Trees"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "k99r1A7krcY",
+    "title": "Segment Tree | Introduction | Basics | Build Segment Tree | Video 1 | codestorywithMIK",
+    "topics": [
+      "Trees and Binary Trees"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "Eht8pA9Qz58",
+    "title": "Comparators in C++ | sort Example | Function Pointer | Functors | Lambda Expressions",
+    "topics": [
+      "Sorting and Intervals"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "cVIOzjfxdbU",
+    "title": "Print Longest Common Subsequence | DP On Strings | DP Concepts & Qns-19",
+    "topics": [
+      "Strings",
+      "Dynamic Programming"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "tp9Y2AqBk6s",
+    "title": "Power Set | Same as Subsets | Magic Of Recursion | Recursion Concepts And Questions",
+    "topics": [
+      "Recursion and Backtracking"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "Q05ZTiqgBtw",
+    "title": "Flattening a Linked List | Magic Of Recursion | Recursion Concepts And Questions | Video 13",
+    "topics": [
+      "Linked Lists",
+      "Recursion and Backtracking"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "NzXtnzQTouk",
+    "title": "Flatten BST to sorted list | Magic Of Recursion | Recursion Concepts And Questions | Video 12",
+    "topics": [
+      "Sorting and Intervals",
+      "Recursion and Backtracking",
+      "Binary Search Trees"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "wXwZSytYrIs",
+    "title": "Rat in a Maze Problem  | Simple Story To Code | Recursion Concepts And Questions | Video 11",
+    "topics": [
+      "Recursion and Backtracking"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "4eEWCQveqk8",
+    "title": "Quick Sort | Simple Story | Story To Code | Recursion Concepts And Questions | Video 9",
+    "topics": [
+      "Sorting and Intervals",
+      "Recursion and Backtracking"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "-cQxPZfYDWs",
+    "title": "Merge Sort | Simple Story | Story To Code | Recursion Concepts And Questions | Video 8",
+    "topics": [
+      "Sorting and Intervals",
+      "Recursion and Backtracking"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "FfUE6gtqOB4",
+    "title": "Tower Of Hanoi | Simple Story | Story To Code | Recursion Concepts And Questions | Video 7",
+    "topics": [
+      "Recursion and Backtracking"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "aDQeF8Izv5I",
+    "title": "Reverse a Stack | O(n) Auxiliary Space | O(1) Auxiliary Space | Video 6",
+    "topics": [
+      "Stack and Monotonic Stack"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "YtxlDPr4kso",
+    "title": "Tail Recursion | Tail call Optimisation | Examples | Recursion Concepts And Questions | Video 5",
+    "topics": [
+      "Recursion and Backtracking"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "eWXLxn4JbZA",
+    "title": "Time Complexity | Space Complexity | Examples | Recursion Concepts And Questions | Video 4",
+    "topics": [
+      "Recursion and Backtracking"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "THStJiQAyD4",
+    "title": "Recursion Tree | Call Stack | Recursion Concepts And Questions | Video 3",
+    "topics": [
+      "Stack and Monotonic Stack",
+      "Recursion and Backtracking",
+      "Trees and Binary Trees"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "V2xavUKCdyY",
+    "title": "Recursion Leap Of Faith | Examples | Recursion Concepts And Questions | Video 2",
+    "topics": [
+      "Recursion and Backtracking"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "pfb1Zduesi8",
+    "title": "Introduction | Recursion Concepts And Questions | Video 1",
+    "topics": [
+      "Recursion and Backtracking"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "AT_A8IcjRSg",
+    "title": "Count digit groupings of a number | Recursion | Memoization | GFG POTD",
+    "topics": [
+      "Recursion and Backtracking"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "VQAp7AQ8JcM",
+    "title": "Count possible ways to construct buildings | Recursion | Memoization | Bottom UP | GFG POTD",
+    "topics": [
+      "Recursion and Backtracking"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "FUPP7bHG9Dw",
+    "title": "Array Pair Sum Divisibility Problem | Brute Force | Optimal | GfG POTD",
+    "topics": [
+      "Arrays and Hashing"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "05FQV0T6YlI",
+    "title": "Anti Diagonal Traversal of Matrix | Simplest Approach | GfG POTD",
+    "topics": [
+      "Matrix Problems"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "i8h_O6u3DSc",
+    "title": "Euler Path | Euler Circuit | PART-2 | Graph Concepts & Qns - 41 | Explanation + Code",
+    "topics": [
+      "Graphs"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "CeO0JEX4QAc",
+    "title": "Euler Path | Euler Circuit | PART-1 | Graph Concepts & Qns - 40 | Explanation+Code",
+    "topics": [
+      "Graphs"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "kGv33AiGhdc",
+    "title": "Disjoint Set Union By SIZE and Path Compression | DSU | Graph Concepts & Qns -39 | Explanation+Code",
+    "topics": [
+      "Graphs",
+      "Disjoint Set Union"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "E6DeC0Zpdns",
+    "title": "Strongly Connected Components | Kosaraju's Algorithm | Intuition | AMAZON | Graph Concepts & Qns- 38",
+    "topics": [
+      "Graphs"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "3tgekNXWXsY",
+    "title": "Kruskal's Algorithm | Minimum Spanning Tree | Full Dry Run | INTUITION | Graph Concepts & Qns - 36",
+    "topics": [
+      "Trees and Binary Trees",
+      "Graphs"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "V9gXzD7g8fw",
+    "title": "Prim's Algorithm | Minimum Spanning Tree | Full Dry Run | INTUITION | Graph Concepts & Qns - 34",
+    "topics": [
+      "Trees and Binary Trees",
+      "Graphs"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "xxvY2UX7YPg",
+    "title": "Minimum Spanning Tree | Easy Theory Full Detail | Amazon, Microsoft | Graph Concepts & Qns - 33",
+    "topics": [
+      "Trees and Binary Trees",
+      "Graphs"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "DzfmJoFq1pc",
+    "title": "Floyd Warshall Algorithm | Full Detail | Samsung | Graph Concepts & Qns - 32 | Explanation + Coding",
+    "topics": [
+      "Graphs",
+      "Advanced Graph Algorithms"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "7eLMOE1jnls",
+    "title": "Roadmap for DP | How to Start DP ? | Topics in DP | DP Concepts & Qns - 1",
+    "topics": [
+      "Dynamic Programming"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "5yTkgeTqKK0",
+    "title": "Bellman-Ford Algorithm | Full Detail | Microsoft, Amazon | Graph Concepts & Qns - 31 | Explanation",
+    "topics": [
+      "Graphs",
+      "Advanced Graph Algorithms"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "8FZo3dcConU",
+    "title": "Restore The Array - (GOOGLE, MICROSOFT) | Recur+Memo | Leetcode-1416 | Live Code + Explanation",
+    "topics": [
+      "Arrays and Hashing"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "icVJUN45f1E",
+    "title": "Shortest Path in Weighted undirected graph | Dijkstra's | Why not BFS ? | Graph Concepts & Qns - 27",
+    "topics": [
+      "Graphs",
+      "Advanced Graph Algorithms"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "l4cxEQnuH-U",
+    "title": "Dijkstra's Algorithm | PART-3 | Why not Queue ? | Microsoft | Graph Concepts & Qns - 26 |Explanation",
+    "topics": [
+      "Graphs",
+      "Advanced Graph Algorithms"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "3qIoYIMidpc",
+    "title": "Dijkstra's Algorithm | PART-2 | (Microsoft) | Graph Concepts & Qns - 25 | Explanation+Coding",
+    "topics": [
+      "Graphs",
+      "Advanced Graph Algorithms"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "xQ3vjWwFRuI",
+    "title": "Dijkstra's Algorithm | PART-1 | Graph Concepts & Qns - 24 | Explanation+Coding",
+    "topics": [
+      "Graphs",
+      "Advanced Graph Algorithms"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "lWU1wI7koGk",
+    "title": "Minimize Maximum of Array - (META) | Leetcode-2439 | Explanation \u2795 Live Coding \ud83e\uddd1\ud83c\udffb\u200d\ud83d\udcbb\ud83d\udc69\ud83c\udffb\u200d\ud83d\udcbb",
+    "topics": [
+      "Arrays and Hashing"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "QonXo5Em5VA",
+    "title": "Optimal Partition of String - (AMAZON) | Leetcode-2405 | Explanation \u2795 Live Coding",
+    "topics": [
+      "Strings"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "Rxf93Ey1fpA",
+    "title": "Binary Search - (Recursive + Iterative) | Leetcode-704 | Explanation \u2795 Live Coding",
+    "topics": [
+      "Binary Search"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "Fx96uB9EIDQ",
+    "title": "Scramble String - (GOOGLE) | Leetcode-87 | Explanation \u2795 Live Coding",
+    "topics": [
+      "Strings"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "q2xBd-D_1KQ",
+    "title": "Number of Operations to Make Network Connected - (AMAZON) | Graph Concepts & Qns - 22 | Coding Live",
+    "topics": [
+      "Graphs"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "0Z8lt7U_kiE",
+    "title": "Satisfiability of Equality Equations - (GOOGLE) | Graph Concepts & Qns - 21 | Explanation+Coding",
+    "topics": [
+      "Graphs"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "lHLW1L8Qc5w",
+    "title": "Symmetric Tree (Leetcode - 101) - (Amazon, Microsoft, Mentor (Siemens)) : Explanation \u2795 Live Coding",
+    "topics": [
+      "Trees and Binary Trees"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "Q64u-W3l3mA",
+    "title": "Merge k Sorted Lists - (Leetcode - 23) - (Google, Amazon, Microsoft..) : Explanation \u2795 Live Coding",
+    "topics": [
+      "Sorting and Intervals"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "9vC4I5sKFsw",
+    "title": "Linked List Random Node - (Leetcode - 382) - (GOOGLE) : Explanation \u2795 Live Coding",
+    "topics": [
+      "Linked Lists"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "m0dG99f5ct4",
+    "title": "Find Duplicate Subtrees (Leetcode - 652) - (GOOGLE) : Explanation \u2795 Live Coding",
+    "topics": [
+      "Trees and Binary Trees"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "Lh0PXb3Hqik",
+    "title": "Data Stream as Disjoint Intervals - (AMAZON) : Explanation \u2795 Live Coding",
+    "topics": [
+      "Sorting and Intervals",
+      "Disjoint Set Union"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "0X0lEtTkk-8",
+    "title": "Detect Cycle using DSU - (Google, Microsoft) | Graph Concepts & Qns - 20 | Explanation+Coding",
+    "topics": [
+      "Graphs"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "NlTjorKsn-Y",
+    "title": "Flip String to Monotone Increasing - (GOOGLE) | Optimal | Explanation \u2795 Live Coding",
+    "topics": [
+      "Strings"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "mLfcUysjj6I",
+    "title": "Flip String to Monotone Increasing - (GOOGLE) | Recursion+Memo | Explanation \u2795 Live Coding",
+    "topics": [
+      "Strings",
+      "Recursion and Backtracking"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "iH3XVIVzl7M",
+    "title": "Disjoint Set Union By Rank and Path Compression | DSU | Graph Concepts & Qns -19| Explanation+Code",
+    "topics": [
+      "Graphs",
+      "Disjoint Set Union"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "AsAdKHkITBQ",
+    "title": "Disjoint Set Union | DSU | Graph Concepts & Qns - 18 | Explanation+Coding",
+    "topics": [
+      "Graphs",
+      "Disjoint Set Union"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "4seuiuW8c0o",
+    "title": "Number of Nodes in the Sub-Tree With the Same Label : Explanation \u2795 Live Coding",
+    "topics": [
+      "Trees and Binary Trees"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "GFOlLFUxvNs",
+    "title": "Binary Tree Preorder Traversal - (Microsoft, Walmart, Flipkart, Amazon) : Explanation \u2795 Live Coding",
+    "topics": [
+      "Trees and Binary Trees"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "YDMkSvNdB20",
+    "title": "Number of Provinces - (Google, Microsoft,Amazon) | BFS | Graph Concepts & Qns - 11 |Explanation-Code",
+    "topics": [
+      "Graphs"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "70LNE8RMPNc",
+    "title": "Number of Provinces - (Google, Microsoft ) | DFS | Graph Concepts & Qns - 10 | Explanation-Code",
+    "topics": [
+      "Graphs"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "74suJP4bwf0",
+    "title": "Graph Concepts & Qns - 9 (Flipkart, Amazon, Microsoft...) : Detect Cycle in Directed Graph using BFS",
+    "topics": [
+      "Graphs"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "uVl4ftleTes",
+    "title": "Graph Concepts & Qns - 8 | Kahn's Algorithm | Topological Sort using BFS",
+    "topics": [
+      "Sorting and Intervals",
+      "Graphs",
+      "Topological Sorting"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "WbbYZRr4arw",
+    "title": "Graph Concepts & Qns - 7 (Microsoft, Accolite, Amazon, Flipkart) : Topological Sort using DFS",
+    "topics": [
+      "Sorting and Intervals",
+      "Graphs",
+      "Topological Sorting"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "K_LamGUvwUc",
+    "title": "Graph Concepts & Qns - 6 | Flipkart, Amazon, Microsoft | Detect Cycle in Directed Graph using DFS",
+    "topics": [
+      "Graphs"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "HqIQmKKo5_I",
+    "title": "Graph Concepts & Qns - 5 (Microsoft, Amazon, Flipkart.) : Detect Cycle in Undirected Graph using BFS",
+    "topics": [
+      "Graphs"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "UrQv5YMC060",
+    "title": "Graph Concepts & Qns - 4 (Microsoft, Amazon, Flipkart) : Detect Cycle in Undirected Graph using DFS",
+    "topics": [
+      "Graphs"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "V4xpJNgxMDY",
+    "title": "Graph Concepts & Qns - 3 : DFS & BFS",
+    "topics": [
+      "Graphs"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "o9JvO7MGQPo",
+    "title": "Graph Concepts & Qns - 2 : Graph Representations \ud83d\ude34\ud83d\ude31\ud83e\udd2f",
+    "topics": [
+      "Graphs"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "5JGiZnr6B5w",
+    "title": "Graph Concepts & Qns - 1 : Graph will no more be a Nightmare \ud83d\ude34\ud83d\ude31\ud83e\udd2f",
+    "topics": [
+      "Graphs"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "Op6YFcs8R9M",
+    "title": "Binary Tree Maximum Path Sum - (Google, Meta, Amazon, Flipkart) : Explanation \u2795 Live Coding",
+    "topics": [
+      "Trees and Binary Trees"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "2XTXL7a6ItI",
+    "title": "Count Complete Tree Nodes -(Amazon, Microsoft, Salesforce, Meta) : Explanation \u2795 Live Coding",
+    "topics": [
+      "Trees and Binary Trees"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "mdej8UiRCkI",
+    "title": "Reverse Words in a String (Amazon, Microsoft, MentorGraphics, MakeMyTrip) : Explanation\u2795Live Coding",
+    "topics": [
+      "Strings",
+      "Graphs"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "06ALbFrgIoQ",
+    "title": "Remove Duplicates from Sorted Array (Google, Amazon, Microsoft\u2026) : Explanation \u2795 Live Coding",
+    "topics": [
+      "Arrays and Hashing",
+      "Sorting and Intervals"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "VeOUal3_s6c",
+    "title": "Remove All Adjacent Duplicates In String (Microsoft, Paytm, Samsung) : Explanation \u2795 Live Coding",
+    "topics": [
+      "Strings"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "pqzvpK8zTHU",
+    "title": "Reverse Vowels of a String (Google, Zoho, Flipkart) : Explanation \u2795 Live Coding \ud83e\uddd1\ud83c\udffb\u200d\ud83d\udcbb\ud83d\udc69\ud83c\udffb\u200d\ud83d\udcbb",
+    "topics": [
+      "Strings"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "Q9EhdRmisVU",
+    "title": "Longest Palindrome by Concatenating Two Letter Words: Greedy Explanation \u2795 Live Coding \ud83e\uddd1\ud83c\udffb\u200d\ud83d\udcbb",
+    "topics": [
+      "Strings",
+      "Greedy Algorithms"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "q-WIid5qu-I",
+    "title": "Toeplitz Matrix -(Google, Meta, Apple) : Explanation \u2795 Live Coding",
+    "topics": [
+      "Matrix Problems"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "zpOhlTndBv0",
+    "title": "Shortest Path in a Grid with Obstacles Elimination -(Google) : Explanation \u2795 Live Coding",
+    "topics": [
+      "Binary Search Trees",
+      "Matrix Problems"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "mE5yg_HcDuE",
+    "title": "Design Web Crawler (Part-IV) : Google, Amazon, Meta : STEP-3 : Design Deep Dive (BFS vs DFS) \ud83c\udfd7\u2699\ufe0f\ud83d\udc77",
+    "topics": [
+      "Graphs"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "eneo_XPUEj0",
+    "title": "Search in Rotated Sorted Array II-(Adobe, Amazon, Microsoft....\ud83e\udd29):Live Coding \ud83e\uddd1\ud83c\udffb\u200d\ud83d\udcbb\ud83d\udc69\ud83c\udffb\u200d\ud83d\udcbb",
+    "topics": [
+      "Arrays and Hashing",
+      "Binary Search",
+      "Sorting and Intervals"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "xFO-MNrwwP8",
+    "title": "Design A URL Shortener (Part-VIII): STEP-3 : DESIGN DEEP DIVE (HASH + COLLISION RESOLUTION) \ud83c\udfd7\u2699\ufe0f\ud83d\udc77",
+    "topics": [
+      "Arrays and Hashing"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "_NCB1v1paII",
+    "title": "Design A URL Shortener (Part-VII): STEP-3 : DESIGN DEEP DIVE (HASH FUNCTION) !!! \ud83c\udfd7\u2699\ufe0f\ud83d\udc77",
+    "topics": [
+      "Arrays and Hashing"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "vV5oRkBWHo4",
+    "title": "Binary Tree Pruning (O(n))- (Google, Amazon, Microsoft) : Explanation + Live Coding \ud83e\uddd1\ud83c\udffb\u200d\ud83d\udcbb\ud83d\udc69\ud83c\udffb\u200d\ud83d\udcbb",
+    "topics": [
+      "Trees and Binary Trees"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "A8ymGwoBefQ",
+    "title": "Design A URL Shortener (Part-V): STEP-2 : URL SHORTENING (HASH FUNCTION) !!! \ud83c\udfd7\u2699\ufe0f\ud83d\udc77",
+    "topics": [
+      "Arrays and Hashing"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "U1VsdRgVevY",
+    "title": "Search in Rotated Sorted Array-(Google, Amazon, Microsoft....\ud83e\udd29):Live Coding \ud83e\uddd1\ud83c\udffb\u200d\ud83d\udcbb\ud83d\udc69\ud83c\udffb\u200d\ud83d\udcbb",
+    "topics": [
+      "Arrays and Hashing",
+      "Binary Search",
+      "Sorting and Intervals"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "HodpFY9Y6Vs",
+    "title": "Find the Rotation Count in Rotated Sorted array-(Amazon, Flipkart, ABCO):Live Coding \ud83e\uddd1\ud83c\udffb\u200d\ud83d\udcbb\ud83d\udc69\ud83c\udffb\u200d\ud83d\udcbb",
+    "topics": [
+      "Arrays and Hashing",
+      "Sorting and Intervals"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "g-gaAYSyt3Q",
+    "title": "Find Leaves Of Binary Tree | Google Onsite 2022 | Amazon | codestorywithMIK",
+    "topics": [
+      "Trees and Binary Trees"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "5zyG8Nw9V78",
+    "title": "Check Completeness of a Binary Tree (DFS) - (Meta, Amazon) : Explanation \u2795 Live Coding",
+    "topics": [
+      "Trees and Binary Trees",
+      "Graphs"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "08e5EBHoXxE",
+    "title": "Check Completeness of a Binary Tree (BFS) - (Meta, Amazon) : Explanation \u2795 Live Coding",
+    "topics": [
+      "Trees and Binary Trees",
+      "Graphs"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "VyLur6btuaU",
+    "title": "Design Key-Value Store - (PART-VIII) : Handling Permanent Failures | Anti-Entropy | Merkle Tree\ud83d\ude31",
+    "topics": [
+      "Trees and Binary Trees"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "jpuDyt-ruFc",
+    "title": "Find First & Last Position Of Element In Sorted Array-(LinkedIn, Amazon):Live Coding \ud83e\uddd1\ud83c\udffb\u200d\ud83d\udcbb\ud83d\udc69\ud83c\udffb\u200d\ud83d\udcbb",
+    "topics": [
+      "Arrays and Hashing",
+      "Sorting and Intervals"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "gsSLay-wcaw",
+    "title": "Two Sum II - Input Array Is Sorted : Explanation \u2795 Live Coding \ud83e\uddd1\ud83c\udffb\u200d\ud83d\udcbb (In Hinglish)",
+    "topics": [
+      "Arrays and Hashing",
+      "Sorting and Intervals"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "PkEiuHDkFW4",
+    "title": "Design Consistent Hashing - Wrap Up #\ufe0f\u20e3\ud83e\udd73\ud83e\udd29",
+    "topics": [
+      "Arrays and Hashing"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "lJGKum53sQk",
+    "title": "Design Consistent Hashing - Virtual Nodes \ufffc#\ufe0f\u20e3\ud83e\udd2f\ud83d\udd75\ud83c\udffb",
+    "topics": [
+      "Arrays and Hashing"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "QMp5YUVNues",
+    "title": "Design Consistent Hashing - Two Problems with Basic Approach \ud83e\udd2f#\ufe0f\u20e3\ud83d\udd75\ud83c\udffb",
+    "topics": [
+      "Arrays and Hashing"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "Ao7ddTg3Gew",
+    "title": "Design Consistent Hashing - How It Works ? #\ufe0f\u20e3\ud83c\udfd7",
+    "topics": [
+      "Arrays and Hashing"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "9_yhj2foAe8",
+    "title": "Design Consistent Hashing - What\u2019s the problem ? Why need it ? #\ufe0f\u20e3\ud83d\udd75\ufe0f",
+    "topics": [
+      "Arrays and Hashing"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  },
+  {
+    "videoId": "aTtcG6XabU8",
+    "title": "Design Rate Limiter : step-2 of 4 (PART-V) - Sliding Window Log Algorithm",
+    "topics": [
+      "Sliding Window"
+    ],
+    "reason": "No verified exact LeetCode match; review video description/summary before linking."
+  }
+]

@@ -1,0 +1,6 @@
+node_modules/
+dist/
+*.tsbuildinfo
+src/data/.evidence-subs/
+__pycache__/
+*.pyc

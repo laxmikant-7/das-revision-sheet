@@ -1,0 +1,61 @@
+[
+  {
+    "videoId": "qases-9gOpk",
+    "videoTitle": "Knuth-Morris-Pratt KMP String Matching Algorithm | Search Pattern | @codestorywithMIK",
+    "evidenceStatus": "transcript-collected",
+    "candidates": [
+      {
+        "confidence": 0.88,
+        "leetcodeNumber": "274",
+        "leetcodeTitle": "H-Index",
+        "leetcodeUrl": "https://leetcode.com/problems/h-index/"
+      }
+    ],
+    "decision": "review-required"
+  },
+  {
+    "videoId": "7Sm0o5lMmfY",
+    "videoTitle": "Find Beautiful Indices in the Given Array | Part I | Part II | Same Code | KMP | Weekly Contest 380",
+    "evidenceStatus": "transcript-collected",
+    "candidates": [
+      {
+        "confidence": 0.88,
+        "leetcodeNumber": "274",
+        "leetcodeTitle": "H-Index",
+        "leetcodeUrl": "https://leetcode.com/problems/h-index/"
+      },
+      {
+        "confidence": 0.88,
+        "leetcodeNumber": "704",
+        "leetcodeTitle": "Binary Search",
+        "leetcodeUrl": "https://leetcode.com/problems/binary-search/"
+      },
+      {
+        "confidence": 0.88,
+        "leetcodeNumber": "3006",
+        "leetcodeTitle": "Find Beautiful Indices in the Given Array I",
+        "leetcodeUrl": "https://leetcode.com/problems/find-beautiful-indices-in-the-given-array-i/"
+      },
+      {
+        "confidence": 0.88,
+        "leetcodeNumber": "3007",
+        "leetcodeTitle": "Maximum Number That Sum of the Prices Is Less Than or Equal to K",
+        "leetcodeUrl": "https://leetcode.com/problems/maximum-number-that-sum-of-the-prices-is-less-than-or-equal-to-k/"
+      },
+      {
+        "confidence": 0.88,
+        "leetcodeNumber": "3008",
+        "leetcodeTitle": "Find Beautiful Indices in the Given Array II",
+        "leetcodeUrl": "https://leetcode.com/problems/find-beautiful-indices-in-the-given-array-ii/"
+      }
+    ],
+    "decision": "review-required"
+  },
+  {
+    "videoId": "7Uj4lP-WKDw",
+    "videoTitle": "Sum of Sortable Integers | Simplest Intuition | Thought Process | Leetcode 3886 | codestorywithMIK",
+    "evidenceStatus": "unavailable",
+    "candidates": [],
+    "decision": "review-required"
+  }
+]

@@ -1,0 +1,27 @@
+{
+  "name": "dsa-revision-dashboard",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "collect": "python scripts/collect_youtube_data.py",
+    "validate-data": "python scripts/validate_dataset.py",
+    "report": "python scripts/generate_report.py",
+    "enrich-leetcode": "python scripts/enrich_leetcode_links.py",
+    "collect-evidence": "python scripts/collect_video_evidence.py",
+    "score-candidates": "python scripts/score_evidence_candidates.py"
+  },
+  "dependencies": {
+    "@vitejs/plugin-react": "latest",
+    "lucide-react": "latest",
+    "react": "latest",
+    "react-dom": "latest",
+    "typescript": "latest",
+    "vite": "latest"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0"
+  }
+}

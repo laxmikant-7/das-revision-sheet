@@ -1,0 +1,12 @@
+{
+  "generatedAt": "2026-12-05T10:21:22.800167+00:00",
+  "source": "https://www.youtube.com/@codestorywithMIK",
+  "playlistsDiscovered": 20,
+  "videosCollectedIncludingMemberships": 365,
+  "uniqueVideos": 1088,
+  "duplicatePlaylistMemberships": 9,
+  "mappedToLeetCode": 827,
+  "manualClassificationRequired": 139,
+  "unavailableDetected": 0,
+  "limitations": "Public inventory derived with yt-dlp. Individual DSA uploads outside playlists are retained with an empty membership. LeetCode links are intentionally empty unless independently verified."
+}
